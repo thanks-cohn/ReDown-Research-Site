@@ -13,6 +13,8 @@ from PIL import Image, ImageDraw, ImageFont
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
+for directory in ('fixtures', 'thumbs'):
+    (ROOT / directory).mkdir(parents=True, exist_ok=True)
 VERSION = '1.0.0'
 RECORDS = []
 STYLES = {
