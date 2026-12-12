@@ -8,8 +8,8 @@
     },
     {
       "path": "index.html",
-      "size_bytes": 4426,
-      "sha256": "a1b9be14d7cf25d2eb886484e9ed4f6c400715c782c5cd85e1a78a20624c50b9"
+      "size_bytes": 4424,
+      "sha256": "cbefabc34f28777fc865fdfcc2a4947abd3fd12de6e6f05ab8228ed1cfd9ef65"
     },
     {
       "path": "experiments.js",
@@ -23,8 +23,8 @@
     },
     {
       "path": "machine-vision.css",
-      "size_bytes": 1767,
-      "sha256": "c4da7efac3c5f23554d7e67cb2354c6b73a09cff2ec625b6beff6779a2ffb901"
+      "size_bytes": 1969,
+      "sha256": "ef9b9e867bce8e5f7562d0b927cfb9215c6eb8b461956ed3d870c811d2a775a5"
     },
     {
       "path": "MACHINE-VISION.md",
