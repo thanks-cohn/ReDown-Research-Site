@@ -2,6 +2,7 @@ import { byId, categories, prepare, search } from './search.js';
 import { experimentPage } from './experiments.js';
 import { initImporter } from './imports.js';
 import { loading } from './loading.js';
+import { addPhotoOutline, adjacentPhotograph, canUsePhotoArrow, initMachineVision } from './machine-vision.mjs';
 
 const $ = id => document.getElementById(id);
 const results = $('results');
@@ -23,6 +24,7 @@ let fallbackIndex = [];
 let workerFailed = false;
 let ready = false;
 let hits = [];
+let photoHits = [];
 let shown = 0;
 let searchTimer;
 let searchKey = 0;
@@ -109,6 +111,8 @@ function initialCount() {
 function commitSearch(key, ids) {
   if (key !== searchKey) return;
   hits = ids.map(id => index.get(id)).filter(Boolean);
+  photoHits = hits.filter(row => row.category === 'Images');
+  updateWindowTitle();
   shown = initialCount();
   extendOnScroll = false;
   results.scrollTop = 0;
@@ -160,6 +164,8 @@ function card(row, related = false) {
   control.setAttribute('aria-label',row.title + ', ' + row.id);
   control.setAttribute('aria-current',String(currentId === row.id));
   const tile = element('span','tile placeholder');
+  const thumbnailRegion = element('span','photo-thumbnail');
+  thumbnailRegion.append(tile);
   const thumbnail = row.thumbnail;
   if (thumbnail && !missingThumbs.has(thumbnail)) {
     const thumb = element('img');
@@ -177,11 +183,15 @@ function card(row, related = false) {
       tile.replaceChildren(element('span','file-art','Thumbnail unavailable'));
     },{once:true});
     tile.append(thumb);
+    if (row.category === 'Images') addPhotoOutline(thumbnailRegion,thumb,'thumbnail',thumb.dataset.fit || 'cover');
   } else {
     if (thumbnail || row.availability === 'missing') tile.classList.add('missing');
     tile.append(element('span','file-art',thumbnail ? 'Thumbnail unavailable' : row.format.toUpperCase()));
   }
-  control.append(tile,element('span','card-title',row.title),element('span','card-meta',row.id + ' · ' + row.format.toUpperCase() + ' · ' + row.source));
+  const label = element('span',row.category === 'Images' ? 'photo-label' : '');
+  label.append(element('span','card-title',row.title),element('span','card-meta',row.id + ' · ' + row.format.toUpperCase() + ' · ' + row.source));
+  if (row.category === 'Images') control.append(thumbnailRegion,label);
+  else control.append(tile,...label.children);
   if (row.tags.length) {
     const tags = element('span','card-tags',row.tags.slice(0,5).join(' · '));
     tags.title = row.tags.join(', ');
@@ -303,10 +313,30 @@ function metadata(row) {
   details.append(list);
   return details;
 }
+function updateWindowTitle() {
+  const state = preview.dataset.photoState;
+  const position = state ? photoHits.findIndex(row => row.id === currentId) + 1 : 0;
+  let title = state ? 'ReDown Lab | EXPANDED | '+currentId+' | '+position+'/'+photoHits.length+' | '+state
+    : 'ReDown Lab | CATALOG';
+  if (document.documentElement.classList.contains('machine-vision')) title += ' | MACHINE VISION';
+  document.title = title;
+}
+
+function setPhotoState(state) {
+  if (state) preview.dataset.photoState = state;
+  else delete preview.dataset.photoState;
+  updateWindowTitle();
+}
+
 async function media(row, box, signal) {
-  const failed = () => box.replaceChildren(element('p','','Resource preview unavailable.'));
+  const failed = () => {
+    if (signal.aborted) return;
+    box.replaceChildren(element('p','','Resource preview unavailable.'));
+    if (row.category === 'Images') setPhotoState('UNAVAILABLE');
+  };
   if (row.availability === 'missing') {
     box.replaceChildren(element('p','','Expected to be unavailable.'));
+    if (row.category === 'Images') setPhotoState('UNAVAILABLE');
     return;
   }
   let node;
@@ -318,10 +348,14 @@ async function media(row, box, signal) {
       node.height = row.height;
     }
     const link = resourceLink(row,'');
-    link.className = '';
+    link.className = 'photo-original';
     link.setAttribute('aria-label','Open original image in a new tab');
     link.style.width = '100%';
     link.append(node);
+    addPhotoOutline(link,node,'original','contain');
+    node.addEventListener('load',() => {
+      if (!signal.aborted && currentId === row.id && node.naturalWidth > 0) setPhotoState('READY');
+    },{once:true,signal});
     box.replaceChildren(link);
   } else if (row.category === 'Videos' || row.category === 'Audio') {
     node = element(row.category === 'Videos' ? 'video' : 'audio');
@@ -378,6 +412,7 @@ async function openPreview(row, origin) {
   unobserveThumbnails($('preview-body'));
   $('workspace').classList.add('open');
   preview.hidden = false;
+  setPhotoState(row.category === 'Images' ? 'LOADING' : null);
   preview.scrollTop = 0;
   $('preview-source').textContent = row.source;
   const mediaBox = element('div','preview-media');
@@ -446,12 +481,21 @@ function closePreview(restoreFocus = true) {
   unobserveThumbnails($('preview-body'));
   $('preview-body').replaceChildren();
   preview.hidden = true;
+  setPhotoState(null);
   $('workspace').classList.remove('open');
   markSelection();
   requestRender();
   if (restoreFocus) (nodeCache.get(focusId)?.firstElementChild || results).focus({preventScroll:true});
 }
 $('close').addEventListener('click',() => closePreview());
+initMachineVision($('machine-vision'),updateWindowTitle);
+document.addEventListener('keydown',event => {
+  if (!preview.dataset.photoState || preview.hidden || $('import-dialog').open || !canUsePhotoArrow(event)) return;
+  const next = adjacentPhotograph(photoHits,currentId,event.key === 'ArrowRight' ? 1 : -1);
+  if (!next) return;
+  event.preventDefault();
+  void openPreview(next);
+});
 document.addEventListener('keydown',event => {
   if (event.key !== 'Escape' || $('import-dialog').open) return;
   if (!suggestions.hidden) hideSuggestions();

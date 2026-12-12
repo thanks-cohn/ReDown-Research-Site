@@ -1,0 +1,35 @@
+{
+  "algorithm": "SHA-256",
+  "artifacts": [
+    {
+      "path": "app.js",
+      "size_bytes": 22852,
+      "sha256": "9729322e01cedb33d530ffdeb59929f3bfadb35bec87cd872441c1f7203cdfda"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 4426,
+      "sha256": "a1b9be14d7cf25d2eb886484e9ed4f6c400715c782c5cd85e1a78a20624c50b9"
+    },
+    {
+      "path": "experiments.js",
+      "size_bytes": 9387,
+      "sha256": "7e1ddbc6e7f10f249300afaa03beea89ffc3a734f8ba016e203307605811d85d"
+    },
+    {
+      "path": "machine-vision.mjs",
+      "size_bytes": 1849,
+      "sha256": "b64445a7af960df54f72fb2758decea202d9fa9422f80aa6bf0ed56c7c653ee4"
+    },
+    {
+      "path": "machine-vision.css",
+      "size_bytes": 1767,
+      "sha256": "c4da7efac3c5f23554d7e67cb2354c6b73a09cff2ec625b6beff6779a2ffb901"
+    },
+    {
+      "path": "MACHINE-VISION.md",
+      "size_bytes": 3389,
+      "sha256": "71639914de584ad95d1490b85a1dc6843970e83398328241f6a1215fc61f9509"
+    }
+  ]
+}

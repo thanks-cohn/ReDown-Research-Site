@@ -6,6 +6,8 @@ const experiments = [
   ['test-failure','Failure testing','Inspect unavailable, malformed and empty fixtures.']
 ];
 const exports = [
+  ['MACHINE-VISION.md','Keyboard controls, recognition colors, window states and verification.'],
+  ['machine-vision-checksums.json','SHA-256 hashes of the updated deployment files.'],
   ['inventory.json','Canonically seeded fixture records and direct resource paths.'],
   ['navigation.json','Site routes, nested destinations and anchors.'],
   ['search-tests.json','Deterministic searches with complete expected ID sequences.'],
