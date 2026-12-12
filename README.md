@@ -1,13 +1,24 @@
 # ReDown Research Laboratory
 
-A static browser fixture lab for ReDown Mini regression campaigns. The published catalog contains 1,005 image entries, including 500 NASA images and one deliberate alias, and 38 video, audio and document entries.
+[Open the deployed lab](https://thanks-cohn.github.io/ReDown-Research-Site/)
 
-- [Fixture inventory](dist/inventory.json)
-- [Fixture checksums](dist/checksums.json)
-- [Operating guide](dist/GUIDE.md)
-- [Expansion and loading settings](dist/EXPANSION.md)
-- [Known limitations](dist/LIMITATIONS.md)
+GitHub Pages builds from the pinned Open Images photographic inventory in data/canonical-photos.json.gz. The compressed manifest is versioned with the source and carries each photograph's stable ID, title, individual credit, license, semantic evidence and byte checksums. Original photos are Open Images JPEGs, with verified photo-only WebP thumbnails and a small PNG/WebP capture set.
 
-Serve the repository's dist directory over HTTP. Run **python -m http.server 8000 --directory dist** from the repository root for a local preview. GitHub Pages publishes dist via the workflow.
+The technical fixture generator produces video, audio and document experiments. The Pages build checks the entire photographic inventory, rejects unapproved sources and stale image files, materializes SHA-256-verified derivatives, and regenerates the catalog and evidence exports. The build cache is optional and each cached derivative is rechecked.
 
-The NASA collection uses its published image titles, direct image and thumbnail URLs, and source records. See the [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). Build the authored fixtures with Python, Pillow, ReportLab and FFmpeg, then run **node tools/build-catalog.mjs** before serving the source checkout locally. The GitHub workflow runs those steps automatically.
+See the deployed [inventory](https://thanks-cohn.github.io/ReDown-Research-Site/inventory.json), [verification report](https://thanks-cohn.github.io/ReDown-Research-Site/VERIFICATION.md), [machine vision guide](https://thanks-cohn.github.io/ReDown-Research-Site/MACHINE-VISION.md), and [release checksums](https://thanks-cohn.github.io/ReDown-Research-Site/release-checksums.json).
+
+## Build locally
+
+Use Node.js 24, Python 3.12, Pillow 13.0.0, ReportLab 4.4.9, FFmpeg and DejaVu Sans.
+
+```sh
+python tools/generate.py
+python tools/hydrate-photos.py
+node tools/build-catalog.mjs
+node tools/verify-search-contract.mjs
+node tools/check-release.mjs
+python -m http.server 8000 --directory dist
+```
+
+The optional `--source-cache` argument accepts a directory of pinned JPEGs by dataset ID for an offline build. The same integrity checks apply to cache and upstream bytes.

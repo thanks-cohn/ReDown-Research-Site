@@ -17,7 +17,7 @@ export function initMachineVision(control, refreshTitle) {
   let enabled = false;
   try { enabled = localStorage.getItem(preferenceKey) === 'on'; } catch {}
   function render() {
-    control.setAttribute('aria-checked',String(enabled));
+    control.setAttribute('aria-pressed',String(enabled));
     document.documentElement.classList.toggle('machine-vision',enabled);
     refreshTitle();
   }

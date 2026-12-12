@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -30,10 +30,22 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install Pillow==13.0.0 reportlab==4.4.9
-      - name: Build and index the static fixtures
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            dist/photo-thumbs
+            dist/photo-variants
+          key: canonical-photos-ubuntu-24.04-${{ hashFiles('data/canonical-photos.json.gz', 'tools/hydrate-photos.py') }}
+      - name: Build and verify the canonical photographic catalog
         run: |
           python tools/generate.py
+          python tools/hydrate-photos.py
           node tools/build-catalog.mjs
+          node tools/verify-search-contract.mjs
+          node tools/check-release.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

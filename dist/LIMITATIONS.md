@@ -1,11 +1,11 @@
 # Limitations
 
-Version 1.0.0
+Version 2.0.0.
 
-- The original ChatGPT Sites deployment is owner-only. The GitHub Pages build serves the updated lab as a standalone site. NASA archive images load over HTTPS from NASA. Their URLs and names are from the publisher and byte lengths and digests are left unverified. The lab stores no ChatGPT credentials and makes no run-time NASA search requests.
-- The neutral JSON fixtures have no verified ReDown schema compatibility. Add reviewed compatible examples when they are available.
-- Browser support determines MP4, WAV and PDF preview behavior. The ZIP fixtures use direct inspection or download. Text previews are limited to 64 KiB.
-- Custom HTTP error codes, delayed headers, throttling, CORS matrices and interrupted transfers require a fixture service. The static suite provides a missing path, malformed JSON, invalid ZIP bytes and available zero-byte text.
-- Imported records are local to the browser until reviewed and merged into the published inventory. External servers can deny embedding, direct requests or downloading. Licenses and claimed imported hashes need independent review.
-- A 10,000-record catalog still needs a proportional text fetch and Worker index. Media and mounted cards are independently bounded. Physical 4 GB hardware has not been benchmarked. Performance varies with viewport, processor load, catalog size and image decode sizes.
-- Burst timestamps show the time a frame was painted into the DOM. Browser scheduling, inactive tabs and CPU load can delay or skip frames.
+- Human captions and label evidence are independent annotation sources. The detector checks supported classes and can miss small, overlapping or unusual objects. Captions are preserved in their original wording and may describe visual details outside the lab title. The audit applies conservative focal-subject checks and sampled human visual inspection. It is not a claim that one reviewer manually inspected all photographs.
+- Exact counts apply only where independent evidence supports an integer. Absence of a recorded count means unknown. A detector may disagree with a human count. The per-object evidence preserves its observation when available. Colors and relations appear only on adequately evidenced rows.
+- Manifest, byte, and perceptual checks are independent from semantic checks. Whole-frame perceptual hashing can miss crop variants, viewpoint changes and different photos of the same event. The split policy prevents the detected exact or near-duplicate images from crossing splits. Re-run leakage checks if adding data or training a model. Original upstream photos and captions can already be present in third-party model training sets.
+- The dataset mirror supplies the canonical JPEG bytes; Flickr attribution pages are referenced for provenance and may change or rate-limit. Active PNG and WebP variants are real photographic derivatives. They are available with separate checksums and a reference to the stable dataset JPEG. Browser image downloads from external HTTPS domains use the browser's native Save Image As or direct resource view.
+- The site has a downloadable blind-observation input and comparison tool. It does not schedule autonomous inference or assert semantic scores for models that were never run. The on-publish detector methodology and confidence evidence are in the verification exports.
+- Physical 4 GB hardware has not been benchmarked. The worker, small initial batch, viewport-bound thumbnail loading and detached off-screen rows limit memory usage. Performance depends on the browser, cache and network path.
+- PDF, video and audio preview capabilities depend on the browser. The neutral lab manifests are not certified ReDown import examples. The failure fixtures cover missing, malformed or empty files; custom delays and transport failures need a controlled server.

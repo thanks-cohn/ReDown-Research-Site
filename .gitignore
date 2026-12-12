@@ -1,2 +1,20 @@
 __pycache__/
 node_modules/
+
+# Verified static build output
+/dist/catalog.json
+/dist/checksums.json
+/dist/details/
+/dist/fixtures/
+/dist/inventory.json
+/dist/photo-thumbs/
+/dist/photo-variants/
+/dist/release-checksums.json
+/dist/retired-fixtures.json
+/dist/search-contract.json
+/dist/search-tests.json
+/dist/semantic-ground-truth.json
+/dist/technical-fixtures.json
+/dist/thumbs/
+/dist/verification-input.json
+/dist/VERIFICATION.md

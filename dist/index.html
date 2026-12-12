@@ -15,7 +15,7 @@
     <a class="identity" href="#library"><span class="mark" aria-hidden="true">R</span><span><strong>ReDown</strong><small>Research Laboratory</small></span></a>
     <form id="search-form" role="search" autocomplete="off">
       <span class="search-icon" aria-hidden="true"></span>
-      <input id="query" type="search" placeholder="Search titles, formats, or fixture IDs" aria-label="Search resources" aria-controls="suggestions" aria-autocomplete="list" spellcheck="false">
+      <input id="query" type="search" placeholder="Search photographs, e.g. count:dog=2" aria-label="Search resources" aria-controls="suggestions" aria-autocomplete="list" spellcheck="false">
       <button type="button" class="clear" id="clear" hidden>Clear</button>
       <div id="suggestions" class="suggestions" hidden></div>
     </form>
@@ -25,7 +25,7 @@
     <nav id="categories" aria-label="Resource categories">
       <button type="button" data-category="All" aria-pressed="false">All</button><button type="button" data-category="Images">Images</button><button type="button" data-category="Videos">Videos</button><button type="button" data-category="Audio">Audio</button><button type="button" data-category="Documents">Documents</button>
     </nav>
-    <button id="machine-vision" type="button" role="switch" aria-checked="false">Machine Vision <span class="vision-switch" aria-hidden="true"></span></button>
+    <button id="machine-vision" type="button" aria-pressed="false">Machine Vision</button>
   </div>
 </header>
 <main id="library" class="library">
@@ -49,7 +49,7 @@
 <dialog id="import-dialog" aria-labelledby="import-title">
   <form id="import-form">
     <div class="dialog-heading"><h2 id="import-title">Add resources</h2><button type="button" class="close" id="close-import" aria-label="Close import">×</button></div>
-    <p>Imports are saved in this browser. Export the added records to include them in the shared Site.</p>
+    <p>Imports are saved in this browser. Photo submissions are staged for verification and can be exported for review. Audio, video, and document imports can be used immediately.</p>
     <label>Resource URL<input id="single-url" type="url" placeholder="https://example.com/image.webp"></label>
     <div class="form-pair"><label>Title<input id="single-title" type="text"></label><label>Category<select id="single-category"><option>Images</option><option>Videos</option><option>Audio</option><option>Documents</option></select></label></div>
     <label>Thumbnail URL <span class="optional">(optional)</span><input id="single-thumb" type="url" placeholder="https://example.com/thumbnail.webp"></label>

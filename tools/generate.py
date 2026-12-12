@@ -1,29 +1,18 @@
-"""Generate the checked-in, original v1 resource files and verification metadata."""
-import colorsys
+"""Regenerate the retained audio, video and document fixtures."""
 import hashlib
-import io
 import json
 import math
-import random
 import subprocess
 import wave
 import zipfile
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
-for directory in ('fixtures', 'thumbs'):
-    (ROOT / directory).mkdir(parents=True, exist_ok=True)
-VERSION = '1.0.0'
+VERSION = '2.0.0'
+for directory in ('fixtures','thumbs'):
+    (ROOT / directory).mkdir(exist_ok=True)
 RECORDS = []
-STYLES = {
-    'Landscapes': ['Alpine Lake', 'Dune Horizon', 'Copper Canyon', 'Rain over the Fjord', 'Violet Foothills', 'Salt Flats', 'Glacier Pass', 'Island at Dusk', 'Red Mesa', 'Blue Valley', 'Tidal Ridge', 'Winter Reservoir'],
-    'Animals': ['Red Fox', 'Snowy Owl', 'Blue Whale', 'Black Cat', 'Desert Hare', 'River Otter', 'Mountain Goat', 'Barn Owl', 'Silver Fox', 'Coral Fish', 'Arctic Cat', 'Moon Rabbit'],
-    'Architecture': ['Concrete Library', 'Harbor Warehouse', 'Brick Courtyard', 'Hill Observatory', 'Canal Museum', 'Glass Station', 'Coastal Archive', 'Midnight Cinema', 'Stone Apartments', 'Desert Pavilion', 'River Embassy', 'North Tower'],
-    'Objects': ['Enamel Kettle', 'Film Camera', 'Desk Lamp', 'Portable Radio', 'Pocket Compass', 'Ceramic Jug', 'Field Notebook', 'Box Camera', 'Blue Teapot', 'Studio Spotlight', 'Signal Radio', 'Pocket Watch'],
-    'Abstract': ['Chromatic Rings', 'Prismatic Drift', 'Ink Orbit', 'Woven Spectrum', 'Copper Interference', 'Lime Sequence', 'Blue Concentric', 'Paper Eclipse', 'Signal Bloom', 'Ultraviolet Loop', 'Tangent Study', 'Pixel Aurora']
-}
 MIME = {'jpeg':'image/jpeg','png':'image/png','webp':'image/webp','gif':'image/gif','svg':'image/svg+xml','mp4':'video/mp4','wav':'audio/wav','pdf':'application/pdf','txt':'text/plain','csv':'text/csv','json':'application/json','zip':'application/zip'}
 
 def put_json(name, value):
@@ -41,178 +30,6 @@ def record(id, title, category, fmt, subject, description, *, path=None, thumbna
                 source='ReDown Research Laboratory', license='CC0-1.0', related_ids=[])
     RECORDS.append(item)
     return item
-
-def color(hue, saturation, light):
-    return tuple(round(x * 255) for x in colorsys.hls_to_rgb(hue % 1, light, saturation))
-
-def composition(subject, width, height, seed, transparent=False):
-    hue = (0.51 + seed * 0.137) % 1
-    rng = random.Random(seed)
-    im = Image.new('RGBA', (width, height))
-    draw = ImageDraw.Draw(im)
-    if not transparent:
-        for y in range(height):
-            frac = y / height
-            draw.line((0,y,width,y), fill=color(hue + frac*.09, .43, .23 + frac*.40))
-    ink = color(hue+.55,.57,.26)
-    light = color(hue+.47,.76,.77)
-    mid = color(hue+.48,.61,.54)
-    def points(values):
-        return [(int(x*width),int(y*height)) for x,y in values]
-    def ellipse(coords, fill):
-        x0,y0,x1,y1 = coords
-        draw.ellipse((x0*width,y0*height,x1*width,y1*height),fill=fill)
-    def rect(coords, fill):
-        x0,y0,x1,y1 = coords
-        draw.rectangle((x0*width,y0*height,x1*width,y1*height),fill=fill)
-    if subject == 'Landscapes':
-        ellipse((.57,.14,.75,.14+.18*width/height), light)
-        for layer in range(5):
-            ridge = [(-.05,1),(-.05,.46+layer*.09)]
-            ridge += [(x/18,.42+layer*.10+rng.uniform(-.17,.14)) for x in range(20)]
-            ridge += [(1.1,1)]
-            draw.polygon(points(ridge),fill=color(hue+layer*.037,.5,.68-layer*.105))
-        for row in range(18):
-            y = .72 + rng.random() * .23
-            x = rng.random()
-            draw.line(points([(x,y),(x+rng.uniform(.028,.13),y)]), fill=color(hue,.50,.44), width=max(1,int(width/720)))
-    elif subject == 'Animals':
-        if seed % 6 in (2,5):
-            ellipse((.19,.38,.76,.69),mid)
-            draw.polygon(points([(.68,.52),(.92,.32),(.85,.61),(.93,.78)]),fill=mid)
-            ellipse((.30,.45,.335,.49),ink)
-            for i in range(10):
-                x,y = rng.uniform(.08,.88),rng.uniform(.08,.91)
-                ellipse((x,y,x+.015,y+.022), light)
-        else:
-            ears = (.13,.27) if seed % 6 in (4,0) else (.25,.32)
-            for side in (0,1):
-                x = .29 + side*.25
-                draw.polygon(points([(x,.48),(x-.07,ears[0]),(x+.19,.40)]),fill=mid)
-                draw.polygon(points([(x-.016,.39),(x-.035,ears[1]),(x+.08,.39)]),fill=ink)
-            ellipse((.22,.36,.78,.79), mid)
-            ellipse((.27,.50,.53,.74),light)
-            ellipse((.47,.50,.73,.74),light)
-            ellipse((.36,.49,.42,.56),ink)
-            ellipse((.58,.49,.64,.56),ink)
-            draw.polygon(points([(.45,.62),(.55,.62),(.50,.70)]),fill=ink)
-    elif subject == 'Architecture':
-        for step in range(4):
-            x = step*.19
-            top = .15+rng.uniform(.015,.36)
-            rect((x+.12,top,x+.31,.87),color(hue+.50,.50,.44+step*.095))
-            draw.polygon(points([(x+.31,top),(x+.35,top+.035),(x+.35,.87),(x+.31,.87)]),fill=ink)
-            for level in range(6):
-                for side in range(2):
-                    y = top+.055+level*.071
-                    rect((x+.145+side*.080,y,x+.20+side*.080,y+.042), light if (level+step+side)%3==0 else ink)
-        rect((0,.87,1,1),color(hue,.41,.22))
-    elif subject == 'Objects':
-        ellipse((.16,.72,.85,.86),ink)
-        style = seed % 6
-        if style in (1,3):
-            rect((.18,.34,.82,.73),ink)
-            rect((.22,.38,.78,.67),mid)
-            ellipse((.37,.38,.68,.70),light)
-            ellipse((.42,.42,.63,.66),ink)
-            ellipse((.49,.46,.58,.53),mid)
-            rect((.27,.29,.41,.34),light)
-        elif style in (0,5):
-            ellipse((.52,.36,.83,.67),ink)
-            ellipse((.57,.41,.77,.61),light)
-            draw.polygon(points([(.32,.46),(.13,.36),(.24,.63),(.39,.69)]),fill=mid)
-            ellipse((.27,.34,.72,.74),mid)
-            ellipse((.32,.33,.65,.43),light)
-            rect((.46,.28,.53,.34),ink)
-        else:
-            width_scale=max(2,int(width*.025))
-            draw.line(points([(.46,.73),(.67,.45),(.52,.29)]),fill=light,width=width_scale)
-            draw.polygon(points([(.38,.27),(.55,.23),(.64,.40),(.25,.44)]),fill=mid)
-            ellipse((.25,.39,.64,.47),light)
-            ellipse((.31,.70,.63,.77),ink)
-    else:
-        for i in range(22):
-            x = .48 + math.cos(i*.71 + seed)*.21
-            y = .51 + math.sin(i*.62)*.19
-            rad = .055+i*.006
-            ellipse((x-rad,y-rad,x+rad,y+rad),color(hue+i*.038,.72,.44+(i%5)*.075))
-    return im
-
-for subject_index,(subject,titles) in enumerate(STYLES.items()):
-    for j,title in enumerate(titles):
-        n = subject_index*12 + j + 1
-        id = f'IMG-{n:03d}'
-        width,height = [(1000,640),(600,900),(720,720),(1280,560),(640,850),(860,580)][j%6]
-        fmt = ['jpeg','webp','png','jpeg','webp','png'][j%6]
-        tags = ['illustration',subject.lower(), 'portrait' if height>width else 'square' if height==width else 'landscape']
-        scenarios = ['thumbnail-original','linked-image','scroll','related-preview']
-        transparent = j == 8 or j == 11
-        if transparent:
-            tags.append('transparent')
-        if j == 9:
-            width,height = 2560,1440
-            tags.append('high-resolution')
-        if j == 10:
-            width,height = 96,128
-            tags.append('low-resolution')
-        im = composition(subject,width,height,n,transparent)
-        path = ROOT / f'fixtures/{id.lower()}.{fmt}'
-        im = im.convert('RGB') if fmt=='jpeg' else im
-        im.save(path, quality=86)
-        thumb = im.copy()
-        thumb.thumbnail((380,320))
-        thumb_path = f'thumbs/{id.lower()}.webp'
-        thumb.save(ROOT / thumb_path,quality=82)
-        record(id,title,'Images',fmt,subject,f'{title}, an original {subject.lower()} illustration. {width} × {height} pixels.',thumbnail=thumb_path,width=width,height=height,tags=tags,scenarios=scenarios)
-
-for i in range(4):
-    id = f'IMG-{61+i:03d}'
-    width,height = (480,320) if i%2==0 else (320,480)
-    if i<2:
-        frames = [composition('Abstract',width,height,70 + i*10 + frame) for frame in range(7)]
-        fmt = 'gif'
-        frames[0].save(ROOT / f'fixtures/{id.lower()}.gif',save_all=True,append_images=frames[1:],duration=260,loop=0)
-        title = ['Chromatic Motion','Portrait Orbit'][i]
-        tags = ['animated','abstract','landscape' if i==0 else 'portrait']
-    else:
-        fmt = 'svg'
-        palette = ['#087b7f','#ab473a'] 
-        svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><rect x="20" y="20" width="{width-40}" height="{height-40}" rx="26" fill="{palette[i-2]}"/><circle cx="{width//2}" cy="{height//2}" r="93" fill="#f3ca7a"/><path d="M40 {height-50} L{width//2} 55 L{width-40} {height-50} Z" fill="#183d4d" opacity=".65"/><text x="{width//2}" y="{height-64}" text-anchor="middle" fill="white" font-family="sans-serif" font-size="23">{id}</text></svg>'
-        (ROOT / f'fixtures/{id.lower()}.svg').write_text(svg,encoding='utf-8')
-        title = ['Vector Prism','Vector Beacon'][i-2]
-        tags = ['vector','transparent','landscape' if i==2 else 'portrait']
-    thumb_path = f'thumbs/{id.lower()}.webp'
-    thumb = frames[0].copy() if i<2 else composition('Abstract',width,height,80+i,True)
-    thumb.thumbnail((360,292))
-    thumb.save(ROOT / thumb_path,quality=82)
-    orientation = 'portrait' if height > width else 'landscape'
-    if orientation not in tags:
-        tags.append(orientation)
-    record(id,title,'Images',fmt,'Abstract',f'{title}, an original {fmt.upper()} illustration.',thumbnail=thumb_path,width=width,height=height,tags=tags,scenarios=['animated' if i<2 else 'transparent','linked-image','related-preview'])
-
-original = RECORDS[0]
-record('IMG-065','Alpine Lake (repeat)','Images','jpeg','Landscapes','An alias serving the same original bytes as IMG-001.',path=original['url'],thumbnail=original['thumbnail'],width=original['width'],height=original['height'],tags=['landscape','repeat'],scenarios=['repeat-image'])
-
-for series_index,(subject,titles) in enumerate(STYLES.items()):
-    for variation in range(88):
-        n = 66 + series_index*88 + variation
-        id = f'IMG-{n:03d}'
-        width,height = [(1024,640),(576,840),(704,704),(1160,560),(656,960),(840,600)][variation%6]
-        fmt = ['jpeg','webp','png','jpeg','webp','png'][variation%6]
-        transparent = fmt=='png' and variation%4==3
-        title = f'{titles[variation%12]} / Study {variation//12+2:02d}'
-        im = composition(subject,width,height,n+70,transparent)
-        if fmt=='jpeg':
-            im = im.convert('RGB')
-        im.save(ROOT / f'fixtures/{id.lower()}.{fmt}',quality=83)
-        thumb = im.copy()
-        thumb.thumbnail((360,292))
-        thumb_path = f'thumbs/{id.lower()}.webp'
-        thumb.save(ROOT / thumb_path,quality=79)
-        shape = 'portrait' if height>width else 'square' if height==width else 'landscape'
-        record(id,title,'Images',fmt,subject,f'{title}, an original {shape} {subject.lower()} illustration. {width} × {height} pixels.',
-               thumbnail=thumb_path,width=width,height=height,tags=['illustration',subject.lower(),shape]+(['transparent'] if transparent else []),
-               scenarios=['thumbnail-original','linked-image','scroll','related-preview'])
 
 for i in range(12):
     id = f'VID-{i+1:03d}'
@@ -304,8 +121,5 @@ for item in RECORDS:
     others.sort(key=lambda r: (r['subject']!=item['subject'],r['format']!=item['format'],r['id']))
     item['related_ids'] = [r['id'] for r in others[:8]]
 
-put_json('inventory.json',dict(version=VERSION,resources=RECORDS))
-put_json('checksums.json',dict(version=VERSION,algorithm='SHA-256',resources=[
-    {key:r[key] for key in ['id','filename','url','mime','width','height','size_bytes','sha256','availability']}
-    for r in RECORDS]))
-print(f'Wrote {len(RECORDS)} records')
+put_json('technical-fixtures.json',dict(version=VERSION,resources=RECORDS))
+print(f'Wrote {len(RECORDS)} retained technical fixture records')

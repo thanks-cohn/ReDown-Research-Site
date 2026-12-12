@@ -83,6 +83,7 @@ function normalizeRow(raw, taken, nextId) {
   const mime = String(raw.mime || mimeTypes[format] || 'application/octet-stream');
   const category = raw.category || ({image:'Images',video:'Videos',audio:'Audio'}[mime.split('/')[0]]) || 'Documents';
   if (!categories.slice(1).includes(category)) throw new Error('Unknown category '+category+'.');
+  if (mime.startsWith('image/') && category !== 'Images') throw new Error('Image files must be submitted as Images for verification.');
   const id = String(raw.id || nextId(category)).trim().toUpperCase();
   if (!new RegExp('^'+prefixes[category]+'-[0-9]{3,}$').test(id)) throw new Error('Invalid fixture identifier '+id+'.');
   if (taken.has(id)) throw new Error('Fixture identifier already exists: '+id+'.');
@@ -151,7 +152,8 @@ export async function initImporter(seed, onChange) {
       await writeAdditions(db,formatted);
       additions = [...additions,...formatted];
       onChange([...seed,...additions]);
-      status.textContent = 'Added '+formatted.length+' resource'+(formatted.length === 1 ? '.' : 's.');
+      const photoCount = formatted.filter(row => row.category === 'Images').length;
+      status.textContent = 'Saved '+formatted.length+' resource(s).'+(photoCount ? ' '+photoCount+' photo submission(s) await verification.' : '');
       form.reset();
     } catch(error) {
       status.textContent = error.message;
@@ -176,7 +178,7 @@ export async function initImporter(seed, onChange) {
     return Array.isArray(json) ? json : json.resources;
   }));
   exports.addEventListener('click',() => {
-    const url = URL.createObjectURL(new Blob([JSON.stringify({version:'1.0.0',resources:additions},null,2)],{type:'application/json'}));
+    const url = URL.createObjectURL(new Blob([JSON.stringify({version:'2.0.0',resources:additions},null,2)],{type:'application/json'}));
     const link = document.createElement('a');
     link.href = url;
     link.download = 'redown-browser-additions.json';

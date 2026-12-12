@@ -11,8 +11,8 @@ const preview = $('preview');
 const query = $('query');
 const suggestions = $('suggestions');
 const filters = {
-  All: ['All formats','JPEG','PNG','WEBP','GIF','SVG','Portrait','Transparent','Animated','Failure'],
-  Images: ['All formats','JPEG','PNG','WEBP','GIF','SVG','Portrait','Transparent','Animated'],
+  All: ['All formats','JPEG','PNG','WEBP','Portrait','Failure'],
+  Images: ['All formats','JPEG','PNG','WEBP','Portrait'],
   Videos: ['All formats','MP4','Portrait'],
   Audio: ['All formats','WAV'],
   Documents: ['All formats','PDF','TXT','CSV','JSON','ZIP','Failure']
@@ -116,6 +116,7 @@ function commitSearch(key, ids) {
   shown = initialCount();
   extendOnScroll = false;
   results.scrollTop = 0;
+  unobserveThumbnails(grid);
   nodeCache.clear();
   lastRange = null;
   $('empty').hidden = hits.length > 0;
@@ -193,8 +194,8 @@ function card(row, related = false) {
   if (row.category === 'Images') control.append(thumbnailRegion,label);
   else control.append(tile,...label.children);
   if (row.tags.length) {
-    const tags = element('span','card-tags',row.tags.slice(0,5).join(' · '));
-    tags.title = row.tags.join(', ');
+    const tags = element('span','card-tags',row.tags.slice(0,6).join(' · '));
+    tags.title = tags.textContent;
     control.append(tags);
   }
   wrapper.append(control);
@@ -305,7 +306,15 @@ function metadata(row) {
   const entries = [
     ['Filename',row.filename],['MIME',row.mime],['Dimensions',row.width && row.height ? row.width+' × '+row.height : null],
     ['Bytes',row.size_bytes],['SHA-256',row.sha256],['Source',row.source],['License',row.license],
-    ['Availability',row.availability],['Tags',row.tags?.join(', ')],['Scenarios',row.scenarios?.join(', ')]
+    ['Availability',row.availability],['Tags',row.tags?.join(', ')],['Scenarios',row.scenarios?.join(', ')],
+    ...(row.semantic_verification_status ? [
+      ['Verification',row.semantic_verification_status],['Collection split',row.split],
+      ['Reference caption',row.verified_reference_caption],['Visible objects',row.expected_visible_objects?.join(', ')],
+      ['Verified counts',Object.entries(row.verified_counts || {}).map(([key,value]) => key+'='+value).join(', ') || 'No exact counts established'],
+      ['Color evidence',row.colors?.join(', ') || 'No color established'],
+      ['Visible relations',row.spatial_relationships?.map(r => r.subject+' '+r.relationship+' '+r.object).join(', ') || 'No relation established'],
+      ['Visual complexity',row.visual_complexity],['Source title',row.original_source_title]
+    ] : [])
   ];
   for (const [label,value] of entries) {
     list.append(element('dt','',label),element('dd','',String(value ?? 'Not recorded')));
@@ -420,8 +429,10 @@ async function openPreview(row, origin) {
   info.append(element('span','preview-id',row.id),element('h1','',row.title),element('p','',row.description));
   const direct = resourceLink(row);
   info.append(direct);
-  if (row.source_url) info.append(resourceLink({url:row.source_url},'Source record'));
-  if (row.availability !== 'missing') {
+  if (row.source_url) info.append(resourceLink({url:row.source_url},'Source and attribution'));
+  if (row.license_url) info.append(resourceLink({url:row.license_url},'License'));
+  if (row.mapped_url && row.mapped_url !== row.url) info.append(resourceLink({url:row.mapped_url},'Original dataset JPEG'));
+  if (row.availability !== 'missing' && !/^https?:/.test(row.url)) {
     const download = element('a','text-button','Download');
     download.href = row.url;
     download.download = row.filename || '';
@@ -579,7 +590,7 @@ function route() {
 window.addEventListener('hashchange',route);
 
 function refreshIndex(rows) {
-  const sorted = rows.sort(byId);
+  const sorted = rows.filter(row => row.category !== 'Images' || row.semantic_verification_status).sort(byId);
   index = new Map(sorted.map(row => [row.id,row]));
   if (worker && !workerFailed) worker.postMessage({items:sorted});
   else fallbackIndex = sorted.map(prepare);

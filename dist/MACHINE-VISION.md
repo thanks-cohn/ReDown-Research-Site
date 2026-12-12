@@ -1,6 +1,6 @@
 # Machine Vision and photograph navigation
 
-Machine Vision is off on first visit. The whole **Machine Vision** switch, including the text and its padding, is clickable. Its setting is stored per site in this browser and takes effect immediately. The control uses a single accessible switch with an explicit on/off state.
+Machine Vision is off on first visit. Click anywhere on the **Machine Vision** button to toggle it, including the text and padding. Its label, size and position are the same in both states. A tinted background shows when it is enabled. The browser stores the preference for each site. Accessibility clients can read its pressed state.
 
 ## Recognition
 
@@ -30,7 +30,7 @@ See [machine-vision-checksums.json](machine-vision-checksums.json) for SHA-256 v
 
 ## Verification
 
-- Traversal logic checked every one of the 1,005 ordered image entries in both directions, plus filtered results, typing guards, and wraparound.
+- Traversal logic checked every one of the 1,040 ordered image entries in both directions, plus filtered results, typing guards, and wraparound.
 - Chrome preview confirmed label activation, reload persistence, Escape, and wraparound from the first to the last result while 15 cards were mounted.
 - The browser geometry checks used landscape, portrait, and square photos across 1,080- and 412-pixel viewports with 80%, 100%, and 125% CSS zoom. The stroke can round by part of a CSS pixel at fractional scales. At the narrowest effective width, the viewer may need scrolling to bring the image center into view.
-- The marker centers hit native image elements and context-menu events were not canceled. Photo positions and sizes matched with the switch on and off.
+- The marker centers hit native image elements and context-menu events were not canceled. Photo positions and sizes matched with the button on and off.

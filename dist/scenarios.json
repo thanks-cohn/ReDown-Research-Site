@@ -1,22 +1,141 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "scenarios": [
-    {"id":"thumbnail-original","fixtures":["IMG-001","IMG-002"],"action":"Right-click a card image, then open its preview and right-click the preview image.","expected":"The card uses a smaller WebP and the preview uses the direct original."},
-    {"id":"linked-image","fixtures":["IMG-001","IMG-064"],"action":"Click the image inside a preview.","expected":"The direct original opens in a new tab."},
-    {"id":"animated","fixtures":["IMG-061","IMG-062"],"action":"Open an animated image preview.","expected":"The original GIF loops. The WebP card thumbnail is static."},
-    {"id":"transparent","fixtures":["IMG-063","IMG-064"],"action":"Open a vector image preview.","expected":"The SVG has transparent margins."},
-    {"id":"repeat-image","fixtures":["IMG-001","IMG-065"],"action":"Compare direct URLs and SHA-256.","expected":"The two fixture IDs alias identical original bytes and URLs."},
-    {"id":"scroll","fixtures":["IMG-505"],"action":"Scroll through the Images category or search by fixture ID.","expected":"Additional batches arrive progressively. Direct ID search finds an initially unrendered resource."},
-    {"id":"related-preview","fixtures":["IMG-001"],"action":"Open the preview, select a related card, and click More.","expected":"Four related cards load first. Related selection replaces the preview. More appends up to four."},
-    {"id":"video-playback","fixtures":["VID-001","VID-002","VID-003"],"action":"Click the native Play control.","expected":"Numbered silent H.264 playback in landscape, portrait and square formats."},
-    {"id":"audio-playback","fixtures":["AUD-001","AUD-007"],"action":"Click the native Play control.","expected":"Mono and stereo reference tones play."},
-    {"id":"direct-file","fixtures":["DOC-001","DOC-002","DOC-003","DOC-004","DOC-005"],"action":"Open the direct URL or download.","expected":"Original file bytes match the checksum export."},
-    {"id":"manifest","route":"#test-manifest","fixtures":["DOC-004","DOC-008","DOC-010","DOC-014"],"expected":"Three neutral lab fixtures parse as JSON. DOC-010 fails parsing."},
-    {"id":"failure","route":"#test-failure","fixtures":["DOC-010","DOC-011","DOC-012","DOC-013"],"expected":"Malformed JSON, invalid ZIP, unavailable PDF and available zero-byte text respectively."},
-    {"id":"screenshot","route":"#test-screenshot","fixtures":["SCR-001","SCR-002","SCR-003"],"expected":"Stable compositions with readable labels, unique colors and numbered markers."},
-    {"id":"burst","route":"#test-burst","fixtures":["BURST-001"],"expected":"Start changes frame and UTC timestamp on the configured interval. Stop freezes. Reset returns to frame 0000."},
-    {"id":"navigation","route":"#test-navigation","fixtures":["NAV-001","NAV-002"],"expected":"Nested route, eight scroll markers and direct fixture routes work via fragment navigation."},
-    {"id":"search","route":"#library","reference":"search-tests.json","expected":"Ordered results match the versioned baseline for each query and filter."},
-    {"id":"inventory-import","route":"#library","expected":"Adds direct URLs or JSON/CSV records, rejects duplicate IDs atomically and persists in the current browser."}
+    {
+      "id": "thumbnail-original",
+      "fixtures": [
+        "IMG-0032257BF3",
+        "IMG-0471D3E80E",
+        "IMG-0B8613DD5B"
+      ],
+      "action": "Right-click a card image, then open its preview and right-click the preview image.",
+      "expected": "The card uses a smaller WebP thumbnail. The preview uses the admitted photographic resource, with source JPEG linked when a photographic format variant is used."
+    },
+    {
+      "id": "linked-image",
+      "fixtures": [
+        "IMG-0032257BF3",
+        "IMG-0471D3E80E",
+        "IMG-0B8613DD5B"
+      ],
+      "action": "Click the image inside a preview.",
+      "expected": "The direct original opens in a new tab."
+    },
+    {
+      "id": "scroll",
+      "fixtures": [
+        "IMG-FF39C85E8E"
+      ],
+      "action": "Scroll through the Images category or search by fixture ID.",
+      "expected": "Additional batches arrive progressively. Direct ID search finds an initially unrendered resource."
+    },
+    {
+      "id": "related-preview",
+      "fixtures": [
+        "IMG-1CBD7A58A2"
+      ],
+      "action": "Open the preview, select a related card, and click More.",
+      "expected": "Four related cards load first. Related selection replaces the preview. More appends up to four."
+    },
+    {
+      "id": "video-playback",
+      "fixtures": [
+        "VID-001",
+        "VID-002",
+        "VID-003"
+      ],
+      "action": "Click the native Play control.",
+      "expected": "Numbered silent H.264 playback in landscape, portrait and square formats."
+    },
+    {
+      "id": "audio-playback",
+      "fixtures": [
+        "AUD-001",
+        "AUD-007"
+      ],
+      "action": "Click the native Play control.",
+      "expected": "Mono and stereo reference tones play."
+    },
+    {
+      "id": "direct-file",
+      "fixtures": [
+        "DOC-001",
+        "DOC-002",
+        "DOC-003",
+        "DOC-004",
+        "DOC-005"
+      ],
+      "action": "Open the direct URL or download.",
+      "expected": "Original file bytes match the checksum export."
+    },
+    {
+      "id": "manifest",
+      "route": "#test-manifest",
+      "fixtures": [
+        "DOC-004",
+        "DOC-008",
+        "DOC-010",
+        "DOC-014"
+      ],
+      "expected": "Three neutral lab fixtures parse as JSON. DOC-010 fails parsing."
+    },
+    {
+      "id": "failure",
+      "route": "#test-failure",
+      "fixtures": [
+        "DOC-010",
+        "DOC-011",
+        "DOC-012",
+        "DOC-013"
+      ],
+      "expected": "Malformed JSON, invalid ZIP, unavailable PDF and available zero-byte text respectively."
+    },
+    {
+      "id": "screenshot",
+      "route": "#test-screenshot",
+      "fixtures": [
+        "SCR-001",
+        "SCR-002",
+        "SCR-003"
+      ],
+      "expected": "Stable compositions with readable labels, unique colors and numbered markers."
+    },
+    {
+      "id": "burst",
+      "route": "#test-burst",
+      "fixtures": [
+        "BURST-001"
+      ],
+      "expected": "Start changes frame and UTC timestamp on the configured interval. Stop freezes. Reset returns to frame 0000."
+    },
+    {
+      "id": "navigation",
+      "route": "#test-navigation",
+      "fixtures": [
+        "NAV-001",
+        "NAV-002"
+      ],
+      "expected": "Nested route, eight scroll markers and direct fixture routes work via fragment navigation."
+    },
+    {
+      "id": "search",
+      "route": "#library",
+      "reference": "search-tests.json",
+      "expected": "Ordered results match the versioned baseline for each query and filter."
+    },
+    {
+      "id": "inventory-import",
+      "route": "#library",
+      "expected": "Non-image imports are local. An imported image is staged for review and stays out of search."
+    },
+    {
+      "id": "semantic-verification",
+      "fixtures": [
+        "IMG-1CBD7A58A2"
+      ],
+      "blind_input": "verification-input.json",
+      "reference": "semantic-ground-truth.json",
+      "expected": "Capture the direct image. Verify its digest. Generate visual observations without the title, then compare with independent references."
+    }
   ]
 }

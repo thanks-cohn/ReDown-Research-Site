@@ -6,13 +6,19 @@ const experiments = [
   ['test-failure','Failure testing','Inspect unavailable, malformed and empty fixtures.']
 ];
 const exports = [
+  ['release-checksums.json','SHA-256 hashes for the canonical catalog and release exports.'],
   ['MACHINE-VISION.md','Keyboard controls, recognition colors, window states and verification.'],
   ['machine-vision-checksums.json','SHA-256 hashes of the updated deployment files.'],
+  ['semantic-ground-truth.json','Reference captions, verified annotations, visual evidence and split assignments.'],
+  ['search-contract.json','Operators, ranking, edge cases and exact expected result order.'],
+  ['verification-input.json','Blind audit list containing fixture IDs and image URLs.'],
+  ['VERIFICATION.md','Photographic coverage, integrity checks and known limits.'],
+  ['retired-fixtures.json','Retired synthetic fixture IDs and previous image paths.'],
   ['inventory.json','Canonically seeded fixture records and direct resource paths.'],
   ['navigation.json','Site routes, nested destinations and anchors.'],
   ['search-tests.json','Deterministic searches with complete expected ID sequences.'],
   ['scenarios.json','Test cases, fixture IDs and expected outcomes.'],
-  ['checksums.json','SHA-256 and availability for the bundled original files.'],
+  ['checksums.json','Byte integrity data for photograph URLs, thumbnails and retained fixtures.'],
   ['GUIDE.md','Operating guide for humans and Codex.'],
   ['EXPANSION.md','Import, deployment and performance tuning.'],
   ['LIMITATIONS.md','Known limits and outstanding server-side work.']
@@ -135,7 +141,7 @@ function navigation(target,argument) {
   heading(target,'Navigation testing','Follow the gallery route or open a fixture directly in the results and preview.');
   cards(target,[
     ['#test-navigation/gallery','Nested gallery','NAV-002 · Eight numbered scroll markers.'],
-    ['#library/IMG-001','Alpine Lake','Open IMG-001 in search and click a related card in its preview.'],
+    ['#library/IMG-1CBD7A58A2','Photographic fixture','Open a verified photograph and select a related card in its preview.'],
     ['#library/VID-002','Portrait Bars','Open VID-002 in search and inspect playback.']
   ]);
 }
@@ -147,7 +153,7 @@ export function experimentPage(target,path,argument) {
     return;
   }
   if (path === 'exports') {
-    heading(target,'Exports','Version 1.0.0. Download the bundled baseline and operating guides.');
+    heading(target,'Exports','Version 2.0.0. Download the photographic baseline and operating guides.');
     cards(target,exports.map(([name,description]) => [name,name,description,true]));
     return;
   }

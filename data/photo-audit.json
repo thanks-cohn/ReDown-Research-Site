@@ -1,0 +1,29 @@
+{
+  "model_url": "https://github.com/ultralytics/yolov5/releases/download/v7.0/yolov5n.onnx",
+  "model_sha256": "04f0e55c26f58d17145b36045780fe1250d5bd2187543e11568e5141d05b3262",
+  "stats": {
+    "accepted": 1312,
+    "detector did not corroborate primary object": 546,
+    "too little unambiguous title detail": 93,
+    "unsupported or small image": 1,
+    "caption did not support a clear primary title": 362,
+    "supplement: detector did not corroborate primary object": 161,
+    "supplement: too little unambiguous title detail": 61
+  },
+  "groups": {
+    "people": 231,
+    "architecture": 115,
+    "vehicles": 165,
+    "animals": 148,
+    "food": 90,
+    "household": 45,
+    "nature": 246
+  },
+  "formats": {
+    "jpeg": 998,
+    "webp": 21,
+    "png": 21
+  },
+  "admitted": 1040,
+  "screened": 1689
+}

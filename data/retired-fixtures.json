@@ -1,0 +1,6040 @@
+{
+  "version": "2.0.0",
+  "resources": [
+    {
+      "id": "IMG-001",
+      "former_title": "Alpine Lake",
+      "old_path": "fixtures/img-001.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-002",
+      "former_title": "Dune Horizon",
+      "old_path": "fixtures/img-002.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-003",
+      "former_title": "Copper Canyon",
+      "old_path": "fixtures/img-003.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-004",
+      "former_title": "Rain over the Fjord",
+      "old_path": "fixtures/img-004.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-005",
+      "former_title": "Violet Foothills",
+      "old_path": "fixtures/img-005.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-006",
+      "former_title": "Salt Flats",
+      "old_path": "fixtures/img-006.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-007",
+      "former_title": "Glacier Pass",
+      "old_path": "fixtures/img-007.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-008",
+      "former_title": "Island at Dusk",
+      "old_path": "fixtures/img-008.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-009",
+      "former_title": "Red Mesa",
+      "old_path": "fixtures/img-009.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-010",
+      "former_title": "Blue Valley",
+      "old_path": "fixtures/img-010.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-011",
+      "former_title": "Tidal Ridge",
+      "old_path": "fixtures/img-011.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-012",
+      "former_title": "Winter Reservoir",
+      "old_path": "fixtures/img-012.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-013",
+      "former_title": "Red Fox",
+      "old_path": "fixtures/img-013.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-014",
+      "former_title": "Snowy Owl",
+      "old_path": "fixtures/img-014.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-015",
+      "former_title": "Blue Whale",
+      "old_path": "fixtures/img-015.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-016",
+      "former_title": "Black Cat",
+      "old_path": "fixtures/img-016.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-017",
+      "former_title": "Desert Hare",
+      "old_path": "fixtures/img-017.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-018",
+      "former_title": "River Otter",
+      "old_path": "fixtures/img-018.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-019",
+      "former_title": "Mountain Goat",
+      "old_path": "fixtures/img-019.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-020",
+      "former_title": "Barn Owl",
+      "old_path": "fixtures/img-020.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-021",
+      "former_title": "Silver Fox",
+      "old_path": "fixtures/img-021.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-022",
+      "former_title": "Coral Fish",
+      "old_path": "fixtures/img-022.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-023",
+      "former_title": "Arctic Cat",
+      "old_path": "fixtures/img-023.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-024",
+      "former_title": "Moon Rabbit",
+      "old_path": "fixtures/img-024.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-025",
+      "former_title": "Concrete Library",
+      "old_path": "fixtures/img-025.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-026",
+      "former_title": "Harbor Warehouse",
+      "old_path": "fixtures/img-026.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-027",
+      "former_title": "Brick Courtyard",
+      "old_path": "fixtures/img-027.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-028",
+      "former_title": "Hill Observatory",
+      "old_path": "fixtures/img-028.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-029",
+      "former_title": "Canal Museum",
+      "old_path": "fixtures/img-029.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-030",
+      "former_title": "Glass Station",
+      "old_path": "fixtures/img-030.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-031",
+      "former_title": "Coastal Archive",
+      "old_path": "fixtures/img-031.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-032",
+      "former_title": "Midnight Cinema",
+      "old_path": "fixtures/img-032.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-033",
+      "former_title": "Stone Apartments",
+      "old_path": "fixtures/img-033.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-034",
+      "former_title": "Desert Pavilion",
+      "old_path": "fixtures/img-034.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-035",
+      "former_title": "River Embassy",
+      "old_path": "fixtures/img-035.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-036",
+      "former_title": "North Tower",
+      "old_path": "fixtures/img-036.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-037",
+      "former_title": "Enamel Kettle",
+      "old_path": "fixtures/img-037.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-038",
+      "former_title": "Film Camera",
+      "old_path": "fixtures/img-038.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-039",
+      "former_title": "Desk Lamp",
+      "old_path": "fixtures/img-039.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-040",
+      "former_title": "Portable Radio",
+      "old_path": "fixtures/img-040.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-041",
+      "former_title": "Pocket Compass",
+      "old_path": "fixtures/img-041.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-042",
+      "former_title": "Ceramic Jug",
+      "old_path": "fixtures/img-042.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-043",
+      "former_title": "Field Notebook",
+      "old_path": "fixtures/img-043.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-044",
+      "former_title": "Box Camera",
+      "old_path": "fixtures/img-044.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-045",
+      "former_title": "Blue Teapot",
+      "old_path": "fixtures/img-045.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-046",
+      "former_title": "Studio Spotlight",
+      "old_path": "fixtures/img-046.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-047",
+      "former_title": "Signal Radio",
+      "old_path": "fixtures/img-047.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-048",
+      "former_title": "Pocket Watch",
+      "old_path": "fixtures/img-048.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-049",
+      "former_title": "Chromatic Rings",
+      "old_path": "fixtures/img-049.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-050",
+      "former_title": "Prismatic Drift",
+      "old_path": "fixtures/img-050.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-051",
+      "former_title": "Ink Orbit",
+      "old_path": "fixtures/img-051.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-052",
+      "former_title": "Woven Spectrum",
+      "old_path": "fixtures/img-052.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-053",
+      "former_title": "Copper Interference",
+      "old_path": "fixtures/img-053.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-054",
+      "former_title": "Lime Sequence",
+      "old_path": "fixtures/img-054.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-055",
+      "former_title": "Blue Concentric",
+      "old_path": "fixtures/img-055.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-056",
+      "former_title": "Paper Eclipse",
+      "old_path": "fixtures/img-056.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-057",
+      "former_title": "Signal Bloom",
+      "old_path": "fixtures/img-057.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-058",
+      "former_title": "Ultraviolet Loop",
+      "old_path": "fixtures/img-058.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-059",
+      "former_title": "Tangent Study",
+      "old_path": "fixtures/img-059.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-060",
+      "former_title": "Pixel Aurora",
+      "old_path": "fixtures/img-060.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-061",
+      "former_title": "Chromatic Motion",
+      "old_path": "fixtures/img-061.gif",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-062",
+      "former_title": "Portrait Orbit",
+      "old_path": "fixtures/img-062.gif",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-063",
+      "former_title": "Vector Prism",
+      "old_path": "fixtures/img-063.svg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-064",
+      "former_title": "Vector Beacon",
+      "old_path": "fixtures/img-064.svg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-065",
+      "former_title": "Alpine Lake (repeat)",
+      "old_path": "fixtures/img-001.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-066",
+      "former_title": "Alpine Lake / Study 02",
+      "old_path": "fixtures/img-066.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-067",
+      "former_title": "Dune Horizon / Study 02",
+      "old_path": "fixtures/img-067.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-068",
+      "former_title": "Copper Canyon / Study 02",
+      "old_path": "fixtures/img-068.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-069",
+      "former_title": "Rain over the Fjord / Study 02",
+      "old_path": "fixtures/img-069.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-070",
+      "former_title": "Violet Foothills / Study 02",
+      "old_path": "fixtures/img-070.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-071",
+      "former_title": "Salt Flats / Study 02",
+      "old_path": "fixtures/img-071.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-072",
+      "former_title": "Glacier Pass / Study 02",
+      "old_path": "fixtures/img-072.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-073",
+      "former_title": "Island at Dusk / Study 02",
+      "old_path": "fixtures/img-073.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-074",
+      "former_title": "Red Mesa / Study 02",
+      "old_path": "fixtures/img-074.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-075",
+      "former_title": "Blue Valley / Study 02",
+      "old_path": "fixtures/img-075.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-076",
+      "former_title": "Tidal Ridge / Study 02",
+      "old_path": "fixtures/img-076.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-077",
+      "former_title": "Winter Reservoir / Study 02",
+      "old_path": "fixtures/img-077.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-078",
+      "former_title": "Alpine Lake / Study 03",
+      "old_path": "fixtures/img-078.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-079",
+      "former_title": "Dune Horizon / Study 03",
+      "old_path": "fixtures/img-079.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-080",
+      "former_title": "Copper Canyon / Study 03",
+      "old_path": "fixtures/img-080.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-081",
+      "former_title": "Rain over the Fjord / Study 03",
+      "old_path": "fixtures/img-081.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-082",
+      "former_title": "Violet Foothills / Study 03",
+      "old_path": "fixtures/img-082.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-083",
+      "former_title": "Salt Flats / Study 03",
+      "old_path": "fixtures/img-083.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-084",
+      "former_title": "Glacier Pass / Study 03",
+      "old_path": "fixtures/img-084.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-085",
+      "former_title": "Island at Dusk / Study 03",
+      "old_path": "fixtures/img-085.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-086",
+      "former_title": "Red Mesa / Study 03",
+      "old_path": "fixtures/img-086.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-087",
+      "former_title": "Blue Valley / Study 03",
+      "old_path": "fixtures/img-087.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-088",
+      "former_title": "Tidal Ridge / Study 03",
+      "old_path": "fixtures/img-088.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-089",
+      "former_title": "Winter Reservoir / Study 03",
+      "old_path": "fixtures/img-089.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-090",
+      "former_title": "Alpine Lake / Study 04",
+      "old_path": "fixtures/img-090.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-091",
+      "former_title": "Dune Horizon / Study 04",
+      "old_path": "fixtures/img-091.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-092",
+      "former_title": "Copper Canyon / Study 04",
+      "old_path": "fixtures/img-092.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-093",
+      "former_title": "Rain over the Fjord / Study 04",
+      "old_path": "fixtures/img-093.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-094",
+      "former_title": "Violet Foothills / Study 04",
+      "old_path": "fixtures/img-094.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-095",
+      "former_title": "Salt Flats / Study 04",
+      "old_path": "fixtures/img-095.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-096",
+      "former_title": "Glacier Pass / Study 04",
+      "old_path": "fixtures/img-096.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-097",
+      "former_title": "Island at Dusk / Study 04",
+      "old_path": "fixtures/img-097.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-098",
+      "former_title": "Red Mesa / Study 04",
+      "old_path": "fixtures/img-098.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-099",
+      "former_title": "Blue Valley / Study 04",
+      "old_path": "fixtures/img-099.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-100",
+      "former_title": "Tidal Ridge / Study 04",
+      "old_path": "fixtures/img-100.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-101",
+      "former_title": "Winter Reservoir / Study 04",
+      "old_path": "fixtures/img-101.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-102",
+      "former_title": "Alpine Lake / Study 05",
+      "old_path": "fixtures/img-102.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-103",
+      "former_title": "Dune Horizon / Study 05",
+      "old_path": "fixtures/img-103.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-104",
+      "former_title": "Copper Canyon / Study 05",
+      "old_path": "fixtures/img-104.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-105",
+      "former_title": "Rain over the Fjord / Study 05",
+      "old_path": "fixtures/img-105.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-106",
+      "former_title": "Violet Foothills / Study 05",
+      "old_path": "fixtures/img-106.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-107",
+      "former_title": "Salt Flats / Study 05",
+      "old_path": "fixtures/img-107.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-108",
+      "former_title": "Glacier Pass / Study 05",
+      "old_path": "fixtures/img-108.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-109",
+      "former_title": "Island at Dusk / Study 05",
+      "old_path": "fixtures/img-109.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-110",
+      "former_title": "Red Mesa / Study 05",
+      "old_path": "fixtures/img-110.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-111",
+      "former_title": "Blue Valley / Study 05",
+      "old_path": "fixtures/img-111.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-112",
+      "former_title": "Tidal Ridge / Study 05",
+      "old_path": "fixtures/img-112.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-113",
+      "former_title": "Winter Reservoir / Study 05",
+      "old_path": "fixtures/img-113.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-114",
+      "former_title": "Alpine Lake / Study 06",
+      "old_path": "fixtures/img-114.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-115",
+      "former_title": "Dune Horizon / Study 06",
+      "old_path": "fixtures/img-115.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-116",
+      "former_title": "Copper Canyon / Study 06",
+      "old_path": "fixtures/img-116.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-117",
+      "former_title": "Rain over the Fjord / Study 06",
+      "old_path": "fixtures/img-117.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-118",
+      "former_title": "Violet Foothills / Study 06",
+      "old_path": "fixtures/img-118.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-119",
+      "former_title": "Salt Flats / Study 06",
+      "old_path": "fixtures/img-119.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-120",
+      "former_title": "Glacier Pass / Study 06",
+      "old_path": "fixtures/img-120.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-121",
+      "former_title": "Island at Dusk / Study 06",
+      "old_path": "fixtures/img-121.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-122",
+      "former_title": "Red Mesa / Study 06",
+      "old_path": "fixtures/img-122.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-123",
+      "former_title": "Blue Valley / Study 06",
+      "old_path": "fixtures/img-123.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-124",
+      "former_title": "Tidal Ridge / Study 06",
+      "old_path": "fixtures/img-124.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-125",
+      "former_title": "Winter Reservoir / Study 06",
+      "old_path": "fixtures/img-125.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-126",
+      "former_title": "Alpine Lake / Study 07",
+      "old_path": "fixtures/img-126.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-127",
+      "former_title": "Dune Horizon / Study 07",
+      "old_path": "fixtures/img-127.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-128",
+      "former_title": "Copper Canyon / Study 07",
+      "old_path": "fixtures/img-128.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-129",
+      "former_title": "Rain over the Fjord / Study 07",
+      "old_path": "fixtures/img-129.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-130",
+      "former_title": "Violet Foothills / Study 07",
+      "old_path": "fixtures/img-130.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-131",
+      "former_title": "Salt Flats / Study 07",
+      "old_path": "fixtures/img-131.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-132",
+      "former_title": "Glacier Pass / Study 07",
+      "old_path": "fixtures/img-132.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-133",
+      "former_title": "Island at Dusk / Study 07",
+      "old_path": "fixtures/img-133.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-134",
+      "former_title": "Red Mesa / Study 07",
+      "old_path": "fixtures/img-134.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-135",
+      "former_title": "Blue Valley / Study 07",
+      "old_path": "fixtures/img-135.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-136",
+      "former_title": "Tidal Ridge / Study 07",
+      "old_path": "fixtures/img-136.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-137",
+      "former_title": "Winter Reservoir / Study 07",
+      "old_path": "fixtures/img-137.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-138",
+      "former_title": "Alpine Lake / Study 08",
+      "old_path": "fixtures/img-138.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-139",
+      "former_title": "Dune Horizon / Study 08",
+      "old_path": "fixtures/img-139.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-140",
+      "former_title": "Copper Canyon / Study 08",
+      "old_path": "fixtures/img-140.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-141",
+      "former_title": "Rain over the Fjord / Study 08",
+      "old_path": "fixtures/img-141.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-142",
+      "former_title": "Violet Foothills / Study 08",
+      "old_path": "fixtures/img-142.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-143",
+      "former_title": "Salt Flats / Study 08",
+      "old_path": "fixtures/img-143.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-144",
+      "former_title": "Glacier Pass / Study 08",
+      "old_path": "fixtures/img-144.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-145",
+      "former_title": "Island at Dusk / Study 08",
+      "old_path": "fixtures/img-145.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-146",
+      "former_title": "Red Mesa / Study 08",
+      "old_path": "fixtures/img-146.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-147",
+      "former_title": "Blue Valley / Study 08",
+      "old_path": "fixtures/img-147.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-148",
+      "former_title": "Tidal Ridge / Study 08",
+      "old_path": "fixtures/img-148.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-149",
+      "former_title": "Winter Reservoir / Study 08",
+      "old_path": "fixtures/img-149.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-150",
+      "former_title": "Alpine Lake / Study 09",
+      "old_path": "fixtures/img-150.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-151",
+      "former_title": "Dune Horizon / Study 09",
+      "old_path": "fixtures/img-151.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-152",
+      "former_title": "Copper Canyon / Study 09",
+      "old_path": "fixtures/img-152.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-153",
+      "former_title": "Rain over the Fjord / Study 09",
+      "old_path": "fixtures/img-153.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-154",
+      "former_title": "Red Fox / Study 02",
+      "old_path": "fixtures/img-154.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-155",
+      "former_title": "Snowy Owl / Study 02",
+      "old_path": "fixtures/img-155.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-156",
+      "former_title": "Blue Whale / Study 02",
+      "old_path": "fixtures/img-156.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-157",
+      "former_title": "Black Cat / Study 02",
+      "old_path": "fixtures/img-157.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-158",
+      "former_title": "Desert Hare / Study 02",
+      "old_path": "fixtures/img-158.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-159",
+      "former_title": "River Otter / Study 02",
+      "old_path": "fixtures/img-159.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-160",
+      "former_title": "Mountain Goat / Study 02",
+      "old_path": "fixtures/img-160.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-161",
+      "former_title": "Barn Owl / Study 02",
+      "old_path": "fixtures/img-161.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-162",
+      "former_title": "Silver Fox / Study 02",
+      "old_path": "fixtures/img-162.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-163",
+      "former_title": "Coral Fish / Study 02",
+      "old_path": "fixtures/img-163.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-164",
+      "former_title": "Arctic Cat / Study 02",
+      "old_path": "fixtures/img-164.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-165",
+      "former_title": "Moon Rabbit / Study 02",
+      "old_path": "fixtures/img-165.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-166",
+      "former_title": "Red Fox / Study 03",
+      "old_path": "fixtures/img-166.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-167",
+      "former_title": "Snowy Owl / Study 03",
+      "old_path": "fixtures/img-167.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-168",
+      "former_title": "Blue Whale / Study 03",
+      "old_path": "fixtures/img-168.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-169",
+      "former_title": "Black Cat / Study 03",
+      "old_path": "fixtures/img-169.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-170",
+      "former_title": "Desert Hare / Study 03",
+      "old_path": "fixtures/img-170.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-171",
+      "former_title": "River Otter / Study 03",
+      "old_path": "fixtures/img-171.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-172",
+      "former_title": "Mountain Goat / Study 03",
+      "old_path": "fixtures/img-172.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-173",
+      "former_title": "Barn Owl / Study 03",
+      "old_path": "fixtures/img-173.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-174",
+      "former_title": "Silver Fox / Study 03",
+      "old_path": "fixtures/img-174.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-175",
+      "former_title": "Coral Fish / Study 03",
+      "old_path": "fixtures/img-175.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-176",
+      "former_title": "Arctic Cat / Study 03",
+      "old_path": "fixtures/img-176.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-177",
+      "former_title": "Moon Rabbit / Study 03",
+      "old_path": "fixtures/img-177.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-178",
+      "former_title": "Red Fox / Study 04",
+      "old_path": "fixtures/img-178.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-179",
+      "former_title": "Snowy Owl / Study 04",
+      "old_path": "fixtures/img-179.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-180",
+      "former_title": "Blue Whale / Study 04",
+      "old_path": "fixtures/img-180.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-181",
+      "former_title": "Black Cat / Study 04",
+      "old_path": "fixtures/img-181.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-182",
+      "former_title": "Desert Hare / Study 04",
+      "old_path": "fixtures/img-182.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-183",
+      "former_title": "River Otter / Study 04",
+      "old_path": "fixtures/img-183.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-184",
+      "former_title": "Mountain Goat / Study 04",
+      "old_path": "fixtures/img-184.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-185",
+      "former_title": "Barn Owl / Study 04",
+      "old_path": "fixtures/img-185.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-186",
+      "former_title": "Silver Fox / Study 04",
+      "old_path": "fixtures/img-186.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-187",
+      "former_title": "Coral Fish / Study 04",
+      "old_path": "fixtures/img-187.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-188",
+      "former_title": "Arctic Cat / Study 04",
+      "old_path": "fixtures/img-188.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-189",
+      "former_title": "Moon Rabbit / Study 04",
+      "old_path": "fixtures/img-189.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-190",
+      "former_title": "Red Fox / Study 05",
+      "old_path": "fixtures/img-190.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-191",
+      "former_title": "Snowy Owl / Study 05",
+      "old_path": "fixtures/img-191.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-192",
+      "former_title": "Blue Whale / Study 05",
+      "old_path": "fixtures/img-192.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-193",
+      "former_title": "Black Cat / Study 05",
+      "old_path": "fixtures/img-193.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-194",
+      "former_title": "Desert Hare / Study 05",
+      "old_path": "fixtures/img-194.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-195",
+      "former_title": "River Otter / Study 05",
+      "old_path": "fixtures/img-195.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-196",
+      "former_title": "Mountain Goat / Study 05",
+      "old_path": "fixtures/img-196.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-197",
+      "former_title": "Barn Owl / Study 05",
+      "old_path": "fixtures/img-197.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-198",
+      "former_title": "Silver Fox / Study 05",
+      "old_path": "fixtures/img-198.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-199",
+      "former_title": "Coral Fish / Study 05",
+      "old_path": "fixtures/img-199.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-200",
+      "former_title": "Arctic Cat / Study 05",
+      "old_path": "fixtures/img-200.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-201",
+      "former_title": "Moon Rabbit / Study 05",
+      "old_path": "fixtures/img-201.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-202",
+      "former_title": "Red Fox / Study 06",
+      "old_path": "fixtures/img-202.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-203",
+      "former_title": "Snowy Owl / Study 06",
+      "old_path": "fixtures/img-203.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-204",
+      "former_title": "Blue Whale / Study 06",
+      "old_path": "fixtures/img-204.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-205",
+      "former_title": "Black Cat / Study 06",
+      "old_path": "fixtures/img-205.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-206",
+      "former_title": "Desert Hare / Study 06",
+      "old_path": "fixtures/img-206.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-207",
+      "former_title": "River Otter / Study 06",
+      "old_path": "fixtures/img-207.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-208",
+      "former_title": "Mountain Goat / Study 06",
+      "old_path": "fixtures/img-208.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-209",
+      "former_title": "Barn Owl / Study 06",
+      "old_path": "fixtures/img-209.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-210",
+      "former_title": "Silver Fox / Study 06",
+      "old_path": "fixtures/img-210.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-211",
+      "former_title": "Coral Fish / Study 06",
+      "old_path": "fixtures/img-211.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-212",
+      "former_title": "Arctic Cat / Study 06",
+      "old_path": "fixtures/img-212.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-213",
+      "former_title": "Moon Rabbit / Study 06",
+      "old_path": "fixtures/img-213.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-214",
+      "former_title": "Red Fox / Study 07",
+      "old_path": "fixtures/img-214.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-215",
+      "former_title": "Snowy Owl / Study 07",
+      "old_path": "fixtures/img-215.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-216",
+      "former_title": "Blue Whale / Study 07",
+      "old_path": "fixtures/img-216.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-217",
+      "former_title": "Black Cat / Study 07",
+      "old_path": "fixtures/img-217.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-218",
+      "former_title": "Desert Hare / Study 07",
+      "old_path": "fixtures/img-218.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-219",
+      "former_title": "River Otter / Study 07",
+      "old_path": "fixtures/img-219.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-220",
+      "former_title": "Mountain Goat / Study 07",
+      "old_path": "fixtures/img-220.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-221",
+      "former_title": "Barn Owl / Study 07",
+      "old_path": "fixtures/img-221.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-222",
+      "former_title": "Silver Fox / Study 07",
+      "old_path": "fixtures/img-222.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-223",
+      "former_title": "Coral Fish / Study 07",
+      "old_path": "fixtures/img-223.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-224",
+      "former_title": "Arctic Cat / Study 07",
+      "old_path": "fixtures/img-224.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-225",
+      "former_title": "Moon Rabbit / Study 07",
+      "old_path": "fixtures/img-225.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-226",
+      "former_title": "Red Fox / Study 08",
+      "old_path": "fixtures/img-226.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-227",
+      "former_title": "Snowy Owl / Study 08",
+      "old_path": "fixtures/img-227.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-228",
+      "former_title": "Blue Whale / Study 08",
+      "old_path": "fixtures/img-228.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-229",
+      "former_title": "Black Cat / Study 08",
+      "old_path": "fixtures/img-229.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-230",
+      "former_title": "Desert Hare / Study 08",
+      "old_path": "fixtures/img-230.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-231",
+      "former_title": "River Otter / Study 08",
+      "old_path": "fixtures/img-231.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-232",
+      "former_title": "Mountain Goat / Study 08",
+      "old_path": "fixtures/img-232.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-233",
+      "former_title": "Barn Owl / Study 08",
+      "old_path": "fixtures/img-233.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-234",
+      "former_title": "Silver Fox / Study 08",
+      "old_path": "fixtures/img-234.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-235",
+      "former_title": "Coral Fish / Study 08",
+      "old_path": "fixtures/img-235.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-236",
+      "former_title": "Arctic Cat / Study 08",
+      "old_path": "fixtures/img-236.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-237",
+      "former_title": "Moon Rabbit / Study 08",
+      "old_path": "fixtures/img-237.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-238",
+      "former_title": "Red Fox / Study 09",
+      "old_path": "fixtures/img-238.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-239",
+      "former_title": "Snowy Owl / Study 09",
+      "old_path": "fixtures/img-239.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-240",
+      "former_title": "Blue Whale / Study 09",
+      "old_path": "fixtures/img-240.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-241",
+      "former_title": "Black Cat / Study 09",
+      "old_path": "fixtures/img-241.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-242",
+      "former_title": "Concrete Library / Study 02",
+      "old_path": "fixtures/img-242.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-243",
+      "former_title": "Harbor Warehouse / Study 02",
+      "old_path": "fixtures/img-243.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-244",
+      "former_title": "Brick Courtyard / Study 02",
+      "old_path": "fixtures/img-244.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-245",
+      "former_title": "Hill Observatory / Study 02",
+      "old_path": "fixtures/img-245.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-246",
+      "former_title": "Canal Museum / Study 02",
+      "old_path": "fixtures/img-246.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-247",
+      "former_title": "Glass Station / Study 02",
+      "old_path": "fixtures/img-247.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-248",
+      "former_title": "Coastal Archive / Study 02",
+      "old_path": "fixtures/img-248.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-249",
+      "former_title": "Midnight Cinema / Study 02",
+      "old_path": "fixtures/img-249.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-250",
+      "former_title": "Stone Apartments / Study 02",
+      "old_path": "fixtures/img-250.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-251",
+      "former_title": "Desert Pavilion / Study 02",
+      "old_path": "fixtures/img-251.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-252",
+      "former_title": "River Embassy / Study 02",
+      "old_path": "fixtures/img-252.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-253",
+      "former_title": "North Tower / Study 02",
+      "old_path": "fixtures/img-253.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-254",
+      "former_title": "Concrete Library / Study 03",
+      "old_path": "fixtures/img-254.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-255",
+      "former_title": "Harbor Warehouse / Study 03",
+      "old_path": "fixtures/img-255.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-256",
+      "former_title": "Brick Courtyard / Study 03",
+      "old_path": "fixtures/img-256.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-257",
+      "former_title": "Hill Observatory / Study 03",
+      "old_path": "fixtures/img-257.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-258",
+      "former_title": "Canal Museum / Study 03",
+      "old_path": "fixtures/img-258.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-259",
+      "former_title": "Glass Station / Study 03",
+      "old_path": "fixtures/img-259.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-260",
+      "former_title": "Coastal Archive / Study 03",
+      "old_path": "fixtures/img-260.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-261",
+      "former_title": "Midnight Cinema / Study 03",
+      "old_path": "fixtures/img-261.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-262",
+      "former_title": "Stone Apartments / Study 03",
+      "old_path": "fixtures/img-262.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-263",
+      "former_title": "Desert Pavilion / Study 03",
+      "old_path": "fixtures/img-263.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-264",
+      "former_title": "River Embassy / Study 03",
+      "old_path": "fixtures/img-264.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-265",
+      "former_title": "North Tower / Study 03",
+      "old_path": "fixtures/img-265.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-266",
+      "former_title": "Concrete Library / Study 04",
+      "old_path": "fixtures/img-266.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-267",
+      "former_title": "Harbor Warehouse / Study 04",
+      "old_path": "fixtures/img-267.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-268",
+      "former_title": "Brick Courtyard / Study 04",
+      "old_path": "fixtures/img-268.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-269",
+      "former_title": "Hill Observatory / Study 04",
+      "old_path": "fixtures/img-269.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-270",
+      "former_title": "Canal Museum / Study 04",
+      "old_path": "fixtures/img-270.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-271",
+      "former_title": "Glass Station / Study 04",
+      "old_path": "fixtures/img-271.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-272",
+      "former_title": "Coastal Archive / Study 04",
+      "old_path": "fixtures/img-272.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-273",
+      "former_title": "Midnight Cinema / Study 04",
+      "old_path": "fixtures/img-273.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-274",
+      "former_title": "Stone Apartments / Study 04",
+      "old_path": "fixtures/img-274.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-275",
+      "former_title": "Desert Pavilion / Study 04",
+      "old_path": "fixtures/img-275.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-276",
+      "former_title": "River Embassy / Study 04",
+      "old_path": "fixtures/img-276.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-277",
+      "former_title": "North Tower / Study 04",
+      "old_path": "fixtures/img-277.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-278",
+      "former_title": "Concrete Library / Study 05",
+      "old_path": "fixtures/img-278.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-279",
+      "former_title": "Harbor Warehouse / Study 05",
+      "old_path": "fixtures/img-279.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-280",
+      "former_title": "Brick Courtyard / Study 05",
+      "old_path": "fixtures/img-280.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-281",
+      "former_title": "Hill Observatory / Study 05",
+      "old_path": "fixtures/img-281.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-282",
+      "former_title": "Canal Museum / Study 05",
+      "old_path": "fixtures/img-282.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-283",
+      "former_title": "Glass Station / Study 05",
+      "old_path": "fixtures/img-283.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-284",
+      "former_title": "Coastal Archive / Study 05",
+      "old_path": "fixtures/img-284.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-285",
+      "former_title": "Midnight Cinema / Study 05",
+      "old_path": "fixtures/img-285.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-286",
+      "former_title": "Stone Apartments / Study 05",
+      "old_path": "fixtures/img-286.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-287",
+      "former_title": "Desert Pavilion / Study 05",
+      "old_path": "fixtures/img-287.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-288",
+      "former_title": "River Embassy / Study 05",
+      "old_path": "fixtures/img-288.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-289",
+      "former_title": "North Tower / Study 05",
+      "old_path": "fixtures/img-289.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-290",
+      "former_title": "Concrete Library / Study 06",
+      "old_path": "fixtures/img-290.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-291",
+      "former_title": "Harbor Warehouse / Study 06",
+      "old_path": "fixtures/img-291.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-292",
+      "former_title": "Brick Courtyard / Study 06",
+      "old_path": "fixtures/img-292.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-293",
+      "former_title": "Hill Observatory / Study 06",
+      "old_path": "fixtures/img-293.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-294",
+      "former_title": "Canal Museum / Study 06",
+      "old_path": "fixtures/img-294.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-295",
+      "former_title": "Glass Station / Study 06",
+      "old_path": "fixtures/img-295.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-296",
+      "former_title": "Coastal Archive / Study 06",
+      "old_path": "fixtures/img-296.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-297",
+      "former_title": "Midnight Cinema / Study 06",
+      "old_path": "fixtures/img-297.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-298",
+      "former_title": "Stone Apartments / Study 06",
+      "old_path": "fixtures/img-298.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-299",
+      "former_title": "Desert Pavilion / Study 06",
+      "old_path": "fixtures/img-299.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-300",
+      "former_title": "River Embassy / Study 06",
+      "old_path": "fixtures/img-300.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-301",
+      "former_title": "North Tower / Study 06",
+      "old_path": "fixtures/img-301.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-302",
+      "former_title": "Concrete Library / Study 07",
+      "old_path": "fixtures/img-302.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-303",
+      "former_title": "Harbor Warehouse / Study 07",
+      "old_path": "fixtures/img-303.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-304",
+      "former_title": "Brick Courtyard / Study 07",
+      "old_path": "fixtures/img-304.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-305",
+      "former_title": "Hill Observatory / Study 07",
+      "old_path": "fixtures/img-305.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-306",
+      "former_title": "Canal Museum / Study 07",
+      "old_path": "fixtures/img-306.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-307",
+      "former_title": "Glass Station / Study 07",
+      "old_path": "fixtures/img-307.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-308",
+      "former_title": "Coastal Archive / Study 07",
+      "old_path": "fixtures/img-308.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-309",
+      "former_title": "Midnight Cinema / Study 07",
+      "old_path": "fixtures/img-309.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-310",
+      "former_title": "Stone Apartments / Study 07",
+      "old_path": "fixtures/img-310.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-311",
+      "former_title": "Desert Pavilion / Study 07",
+      "old_path": "fixtures/img-311.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-312",
+      "former_title": "River Embassy / Study 07",
+      "old_path": "fixtures/img-312.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-313",
+      "former_title": "North Tower / Study 07",
+      "old_path": "fixtures/img-313.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-314",
+      "former_title": "Concrete Library / Study 08",
+      "old_path": "fixtures/img-314.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-315",
+      "former_title": "Harbor Warehouse / Study 08",
+      "old_path": "fixtures/img-315.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-316",
+      "former_title": "Brick Courtyard / Study 08",
+      "old_path": "fixtures/img-316.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-317",
+      "former_title": "Hill Observatory / Study 08",
+      "old_path": "fixtures/img-317.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-318",
+      "former_title": "Canal Museum / Study 08",
+      "old_path": "fixtures/img-318.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-319",
+      "former_title": "Glass Station / Study 08",
+      "old_path": "fixtures/img-319.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-320",
+      "former_title": "Coastal Archive / Study 08",
+      "old_path": "fixtures/img-320.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-321",
+      "former_title": "Midnight Cinema / Study 08",
+      "old_path": "fixtures/img-321.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-322",
+      "former_title": "Stone Apartments / Study 08",
+      "old_path": "fixtures/img-322.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-323",
+      "former_title": "Desert Pavilion / Study 08",
+      "old_path": "fixtures/img-323.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-324",
+      "former_title": "River Embassy / Study 08",
+      "old_path": "fixtures/img-324.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-325",
+      "former_title": "North Tower / Study 08",
+      "old_path": "fixtures/img-325.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-326",
+      "former_title": "Concrete Library / Study 09",
+      "old_path": "fixtures/img-326.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-327",
+      "former_title": "Harbor Warehouse / Study 09",
+      "old_path": "fixtures/img-327.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-328",
+      "former_title": "Brick Courtyard / Study 09",
+      "old_path": "fixtures/img-328.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-329",
+      "former_title": "Hill Observatory / Study 09",
+      "old_path": "fixtures/img-329.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-330",
+      "former_title": "Enamel Kettle / Study 02",
+      "old_path": "fixtures/img-330.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-331",
+      "former_title": "Film Camera / Study 02",
+      "old_path": "fixtures/img-331.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-332",
+      "former_title": "Desk Lamp / Study 02",
+      "old_path": "fixtures/img-332.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-333",
+      "former_title": "Portable Radio / Study 02",
+      "old_path": "fixtures/img-333.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-334",
+      "former_title": "Pocket Compass / Study 02",
+      "old_path": "fixtures/img-334.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-335",
+      "former_title": "Ceramic Jug / Study 02",
+      "old_path": "fixtures/img-335.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-336",
+      "former_title": "Field Notebook / Study 02",
+      "old_path": "fixtures/img-336.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-337",
+      "former_title": "Box Camera / Study 02",
+      "old_path": "fixtures/img-337.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-338",
+      "former_title": "Blue Teapot / Study 02",
+      "old_path": "fixtures/img-338.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-339",
+      "former_title": "Studio Spotlight / Study 02",
+      "old_path": "fixtures/img-339.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-340",
+      "former_title": "Signal Radio / Study 02",
+      "old_path": "fixtures/img-340.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-341",
+      "former_title": "Pocket Watch / Study 02",
+      "old_path": "fixtures/img-341.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-342",
+      "former_title": "Enamel Kettle / Study 03",
+      "old_path": "fixtures/img-342.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-343",
+      "former_title": "Film Camera / Study 03",
+      "old_path": "fixtures/img-343.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-344",
+      "former_title": "Desk Lamp / Study 03",
+      "old_path": "fixtures/img-344.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-345",
+      "former_title": "Portable Radio / Study 03",
+      "old_path": "fixtures/img-345.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-346",
+      "former_title": "Pocket Compass / Study 03",
+      "old_path": "fixtures/img-346.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-347",
+      "former_title": "Ceramic Jug / Study 03",
+      "old_path": "fixtures/img-347.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-348",
+      "former_title": "Field Notebook / Study 03",
+      "old_path": "fixtures/img-348.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-349",
+      "former_title": "Box Camera / Study 03",
+      "old_path": "fixtures/img-349.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-350",
+      "former_title": "Blue Teapot / Study 03",
+      "old_path": "fixtures/img-350.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-351",
+      "former_title": "Studio Spotlight / Study 03",
+      "old_path": "fixtures/img-351.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-352",
+      "former_title": "Signal Radio / Study 03",
+      "old_path": "fixtures/img-352.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-353",
+      "former_title": "Pocket Watch / Study 03",
+      "old_path": "fixtures/img-353.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-354",
+      "former_title": "Enamel Kettle / Study 04",
+      "old_path": "fixtures/img-354.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-355",
+      "former_title": "Film Camera / Study 04",
+      "old_path": "fixtures/img-355.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-356",
+      "former_title": "Desk Lamp / Study 04",
+      "old_path": "fixtures/img-356.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-357",
+      "former_title": "Portable Radio / Study 04",
+      "old_path": "fixtures/img-357.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-358",
+      "former_title": "Pocket Compass / Study 04",
+      "old_path": "fixtures/img-358.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-359",
+      "former_title": "Ceramic Jug / Study 04",
+      "old_path": "fixtures/img-359.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-360",
+      "former_title": "Field Notebook / Study 04",
+      "old_path": "fixtures/img-360.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-361",
+      "former_title": "Box Camera / Study 04",
+      "old_path": "fixtures/img-361.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-362",
+      "former_title": "Blue Teapot / Study 04",
+      "old_path": "fixtures/img-362.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-363",
+      "former_title": "Studio Spotlight / Study 04",
+      "old_path": "fixtures/img-363.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-364",
+      "former_title": "Signal Radio / Study 04",
+      "old_path": "fixtures/img-364.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-365",
+      "former_title": "Pocket Watch / Study 04",
+      "old_path": "fixtures/img-365.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-366",
+      "former_title": "Enamel Kettle / Study 05",
+      "old_path": "fixtures/img-366.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-367",
+      "former_title": "Film Camera / Study 05",
+      "old_path": "fixtures/img-367.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-368",
+      "former_title": "Desk Lamp / Study 05",
+      "old_path": "fixtures/img-368.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-369",
+      "former_title": "Portable Radio / Study 05",
+      "old_path": "fixtures/img-369.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-370",
+      "former_title": "Pocket Compass / Study 05",
+      "old_path": "fixtures/img-370.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-371",
+      "former_title": "Ceramic Jug / Study 05",
+      "old_path": "fixtures/img-371.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-372",
+      "former_title": "Field Notebook / Study 05",
+      "old_path": "fixtures/img-372.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-373",
+      "former_title": "Box Camera / Study 05",
+      "old_path": "fixtures/img-373.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-374",
+      "former_title": "Blue Teapot / Study 05",
+      "old_path": "fixtures/img-374.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-375",
+      "former_title": "Studio Spotlight / Study 05",
+      "old_path": "fixtures/img-375.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-376",
+      "former_title": "Signal Radio / Study 05",
+      "old_path": "fixtures/img-376.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-377",
+      "former_title": "Pocket Watch / Study 05",
+      "old_path": "fixtures/img-377.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-378",
+      "former_title": "Enamel Kettle / Study 06",
+      "old_path": "fixtures/img-378.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-379",
+      "former_title": "Film Camera / Study 06",
+      "old_path": "fixtures/img-379.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-380",
+      "former_title": "Desk Lamp / Study 06",
+      "old_path": "fixtures/img-380.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-381",
+      "former_title": "Portable Radio / Study 06",
+      "old_path": "fixtures/img-381.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-382",
+      "former_title": "Pocket Compass / Study 06",
+      "old_path": "fixtures/img-382.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-383",
+      "former_title": "Ceramic Jug / Study 06",
+      "old_path": "fixtures/img-383.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-384",
+      "former_title": "Field Notebook / Study 06",
+      "old_path": "fixtures/img-384.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-385",
+      "former_title": "Box Camera / Study 06",
+      "old_path": "fixtures/img-385.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-386",
+      "former_title": "Blue Teapot / Study 06",
+      "old_path": "fixtures/img-386.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-387",
+      "former_title": "Studio Spotlight / Study 06",
+      "old_path": "fixtures/img-387.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-388",
+      "former_title": "Signal Radio / Study 06",
+      "old_path": "fixtures/img-388.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-389",
+      "former_title": "Pocket Watch / Study 06",
+      "old_path": "fixtures/img-389.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-390",
+      "former_title": "Enamel Kettle / Study 07",
+      "old_path": "fixtures/img-390.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-391",
+      "former_title": "Film Camera / Study 07",
+      "old_path": "fixtures/img-391.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-392",
+      "former_title": "Desk Lamp / Study 07",
+      "old_path": "fixtures/img-392.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-393",
+      "former_title": "Portable Radio / Study 07",
+      "old_path": "fixtures/img-393.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-394",
+      "former_title": "Pocket Compass / Study 07",
+      "old_path": "fixtures/img-394.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-395",
+      "former_title": "Ceramic Jug / Study 07",
+      "old_path": "fixtures/img-395.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-396",
+      "former_title": "Field Notebook / Study 07",
+      "old_path": "fixtures/img-396.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-397",
+      "former_title": "Box Camera / Study 07",
+      "old_path": "fixtures/img-397.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-398",
+      "former_title": "Blue Teapot / Study 07",
+      "old_path": "fixtures/img-398.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-399",
+      "former_title": "Studio Spotlight / Study 07",
+      "old_path": "fixtures/img-399.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-400",
+      "former_title": "Signal Radio / Study 07",
+      "old_path": "fixtures/img-400.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-401",
+      "former_title": "Pocket Watch / Study 07",
+      "old_path": "fixtures/img-401.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-402",
+      "former_title": "Enamel Kettle / Study 08",
+      "old_path": "fixtures/img-402.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-403",
+      "former_title": "Film Camera / Study 08",
+      "old_path": "fixtures/img-403.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-404",
+      "former_title": "Desk Lamp / Study 08",
+      "old_path": "fixtures/img-404.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-405",
+      "former_title": "Portable Radio / Study 08",
+      "old_path": "fixtures/img-405.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-406",
+      "former_title": "Pocket Compass / Study 08",
+      "old_path": "fixtures/img-406.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-407",
+      "former_title": "Ceramic Jug / Study 08",
+      "old_path": "fixtures/img-407.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-408",
+      "former_title": "Field Notebook / Study 08",
+      "old_path": "fixtures/img-408.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-409",
+      "former_title": "Box Camera / Study 08",
+      "old_path": "fixtures/img-409.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-410",
+      "former_title": "Blue Teapot / Study 08",
+      "old_path": "fixtures/img-410.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-411",
+      "former_title": "Studio Spotlight / Study 08",
+      "old_path": "fixtures/img-411.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-412",
+      "former_title": "Signal Radio / Study 08",
+      "old_path": "fixtures/img-412.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-413",
+      "former_title": "Pocket Watch / Study 08",
+      "old_path": "fixtures/img-413.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-414",
+      "former_title": "Enamel Kettle / Study 09",
+      "old_path": "fixtures/img-414.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-415",
+      "former_title": "Film Camera / Study 09",
+      "old_path": "fixtures/img-415.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-416",
+      "former_title": "Desk Lamp / Study 09",
+      "old_path": "fixtures/img-416.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-417",
+      "former_title": "Portable Radio / Study 09",
+      "old_path": "fixtures/img-417.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-418",
+      "former_title": "Chromatic Rings / Study 02",
+      "old_path": "fixtures/img-418.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-419",
+      "former_title": "Prismatic Drift / Study 02",
+      "old_path": "fixtures/img-419.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-420",
+      "former_title": "Ink Orbit / Study 02",
+      "old_path": "fixtures/img-420.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-421",
+      "former_title": "Woven Spectrum / Study 02",
+      "old_path": "fixtures/img-421.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-422",
+      "former_title": "Copper Interference / Study 02",
+      "old_path": "fixtures/img-422.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-423",
+      "former_title": "Lime Sequence / Study 02",
+      "old_path": "fixtures/img-423.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-424",
+      "former_title": "Blue Concentric / Study 02",
+      "old_path": "fixtures/img-424.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-425",
+      "former_title": "Paper Eclipse / Study 02",
+      "old_path": "fixtures/img-425.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-426",
+      "former_title": "Signal Bloom / Study 02",
+      "old_path": "fixtures/img-426.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-427",
+      "former_title": "Ultraviolet Loop / Study 02",
+      "old_path": "fixtures/img-427.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-428",
+      "former_title": "Tangent Study / Study 02",
+      "old_path": "fixtures/img-428.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-429",
+      "former_title": "Pixel Aurora / Study 02",
+      "old_path": "fixtures/img-429.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-430",
+      "former_title": "Chromatic Rings / Study 03",
+      "old_path": "fixtures/img-430.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-431",
+      "former_title": "Prismatic Drift / Study 03",
+      "old_path": "fixtures/img-431.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-432",
+      "former_title": "Ink Orbit / Study 03",
+      "old_path": "fixtures/img-432.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-433",
+      "former_title": "Woven Spectrum / Study 03",
+      "old_path": "fixtures/img-433.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-434",
+      "former_title": "Copper Interference / Study 03",
+      "old_path": "fixtures/img-434.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-435",
+      "former_title": "Lime Sequence / Study 03",
+      "old_path": "fixtures/img-435.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-436",
+      "former_title": "Blue Concentric / Study 03",
+      "old_path": "fixtures/img-436.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-437",
+      "former_title": "Paper Eclipse / Study 03",
+      "old_path": "fixtures/img-437.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-438",
+      "former_title": "Signal Bloom / Study 03",
+      "old_path": "fixtures/img-438.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-439",
+      "former_title": "Ultraviolet Loop / Study 03",
+      "old_path": "fixtures/img-439.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-440",
+      "former_title": "Tangent Study / Study 03",
+      "old_path": "fixtures/img-440.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-441",
+      "former_title": "Pixel Aurora / Study 03",
+      "old_path": "fixtures/img-441.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-442",
+      "former_title": "Chromatic Rings / Study 04",
+      "old_path": "fixtures/img-442.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-443",
+      "former_title": "Prismatic Drift / Study 04",
+      "old_path": "fixtures/img-443.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-444",
+      "former_title": "Ink Orbit / Study 04",
+      "old_path": "fixtures/img-444.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-445",
+      "former_title": "Woven Spectrum / Study 04",
+      "old_path": "fixtures/img-445.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-446",
+      "former_title": "Copper Interference / Study 04",
+      "old_path": "fixtures/img-446.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-447",
+      "former_title": "Lime Sequence / Study 04",
+      "old_path": "fixtures/img-447.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-448",
+      "former_title": "Blue Concentric / Study 04",
+      "old_path": "fixtures/img-448.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-449",
+      "former_title": "Paper Eclipse / Study 04",
+      "old_path": "fixtures/img-449.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-450",
+      "former_title": "Signal Bloom / Study 04",
+      "old_path": "fixtures/img-450.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-451",
+      "former_title": "Ultraviolet Loop / Study 04",
+      "old_path": "fixtures/img-451.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-452",
+      "former_title": "Tangent Study / Study 04",
+      "old_path": "fixtures/img-452.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-453",
+      "former_title": "Pixel Aurora / Study 04",
+      "old_path": "fixtures/img-453.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-454",
+      "former_title": "Chromatic Rings / Study 05",
+      "old_path": "fixtures/img-454.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-455",
+      "former_title": "Prismatic Drift / Study 05",
+      "old_path": "fixtures/img-455.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-456",
+      "former_title": "Ink Orbit / Study 05",
+      "old_path": "fixtures/img-456.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-457",
+      "former_title": "Woven Spectrum / Study 05",
+      "old_path": "fixtures/img-457.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-458",
+      "former_title": "Copper Interference / Study 05",
+      "old_path": "fixtures/img-458.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-459",
+      "former_title": "Lime Sequence / Study 05",
+      "old_path": "fixtures/img-459.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-460",
+      "former_title": "Blue Concentric / Study 05",
+      "old_path": "fixtures/img-460.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-461",
+      "former_title": "Paper Eclipse / Study 05",
+      "old_path": "fixtures/img-461.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-462",
+      "former_title": "Signal Bloom / Study 05",
+      "old_path": "fixtures/img-462.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-463",
+      "former_title": "Ultraviolet Loop / Study 05",
+      "old_path": "fixtures/img-463.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-464",
+      "former_title": "Tangent Study / Study 05",
+      "old_path": "fixtures/img-464.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-465",
+      "former_title": "Pixel Aurora / Study 05",
+      "old_path": "fixtures/img-465.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-466",
+      "former_title": "Chromatic Rings / Study 06",
+      "old_path": "fixtures/img-466.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-467",
+      "former_title": "Prismatic Drift / Study 06",
+      "old_path": "fixtures/img-467.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-468",
+      "former_title": "Ink Orbit / Study 06",
+      "old_path": "fixtures/img-468.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-469",
+      "former_title": "Woven Spectrum / Study 06",
+      "old_path": "fixtures/img-469.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-470",
+      "former_title": "Copper Interference / Study 06",
+      "old_path": "fixtures/img-470.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-471",
+      "former_title": "Lime Sequence / Study 06",
+      "old_path": "fixtures/img-471.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-472",
+      "former_title": "Blue Concentric / Study 06",
+      "old_path": "fixtures/img-472.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-473",
+      "former_title": "Paper Eclipse / Study 06",
+      "old_path": "fixtures/img-473.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-474",
+      "former_title": "Signal Bloom / Study 06",
+      "old_path": "fixtures/img-474.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-475",
+      "former_title": "Ultraviolet Loop / Study 06",
+      "old_path": "fixtures/img-475.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-476",
+      "former_title": "Tangent Study / Study 06",
+      "old_path": "fixtures/img-476.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-477",
+      "former_title": "Pixel Aurora / Study 06",
+      "old_path": "fixtures/img-477.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-478",
+      "former_title": "Chromatic Rings / Study 07",
+      "old_path": "fixtures/img-478.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-479",
+      "former_title": "Prismatic Drift / Study 07",
+      "old_path": "fixtures/img-479.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-480",
+      "former_title": "Ink Orbit / Study 07",
+      "old_path": "fixtures/img-480.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-481",
+      "former_title": "Woven Spectrum / Study 07",
+      "old_path": "fixtures/img-481.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-482",
+      "former_title": "Copper Interference / Study 07",
+      "old_path": "fixtures/img-482.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-483",
+      "former_title": "Lime Sequence / Study 07",
+      "old_path": "fixtures/img-483.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-484",
+      "former_title": "Blue Concentric / Study 07",
+      "old_path": "fixtures/img-484.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-485",
+      "former_title": "Paper Eclipse / Study 07",
+      "old_path": "fixtures/img-485.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-486",
+      "former_title": "Signal Bloom / Study 07",
+      "old_path": "fixtures/img-486.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-487",
+      "former_title": "Ultraviolet Loop / Study 07",
+      "old_path": "fixtures/img-487.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-488",
+      "former_title": "Tangent Study / Study 07",
+      "old_path": "fixtures/img-488.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-489",
+      "former_title": "Pixel Aurora / Study 07",
+      "old_path": "fixtures/img-489.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-490",
+      "former_title": "Chromatic Rings / Study 08",
+      "old_path": "fixtures/img-490.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-491",
+      "former_title": "Prismatic Drift / Study 08",
+      "old_path": "fixtures/img-491.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-492",
+      "former_title": "Ink Orbit / Study 08",
+      "old_path": "fixtures/img-492.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-493",
+      "former_title": "Woven Spectrum / Study 08",
+      "old_path": "fixtures/img-493.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-494",
+      "former_title": "Copper Interference / Study 08",
+      "old_path": "fixtures/img-494.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-495",
+      "former_title": "Lime Sequence / Study 08",
+      "old_path": "fixtures/img-495.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-496",
+      "former_title": "Blue Concentric / Study 08",
+      "old_path": "fixtures/img-496.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-497",
+      "former_title": "Paper Eclipse / Study 08",
+      "old_path": "fixtures/img-497.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-498",
+      "former_title": "Signal Bloom / Study 08",
+      "old_path": "fixtures/img-498.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-499",
+      "former_title": "Ultraviolet Loop / Study 08",
+      "old_path": "fixtures/img-499.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-500",
+      "former_title": "Tangent Study / Study 08",
+      "old_path": "fixtures/img-500.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-501",
+      "former_title": "Pixel Aurora / Study 08",
+      "old_path": "fixtures/img-501.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-502",
+      "former_title": "Chromatic Rings / Study 09",
+      "old_path": "fixtures/img-502.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-503",
+      "former_title": "Prismatic Drift / Study 09",
+      "old_path": "fixtures/img-503.webp",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-504",
+      "former_title": "Ink Orbit / Study 09",
+      "old_path": "fixtures/img-504.png",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-505",
+      "former_title": "Woven Spectrum / Study 09",
+      "old_path": "fixtures/img-505.jpeg",
+      "status": "retired",
+      "reason": "Synthetic image removed from the active photographic inventory"
+    },
+    {
+      "id": "IMG-506",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-507",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-508",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-509",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-510",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-511",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-512",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-513",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-514",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-515",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-516",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-517",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-518",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-519",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-520",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-521",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-522",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-523",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-524",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-525",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-526",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-527",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-528",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-529",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-530",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-531",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-532",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-533",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-534",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-535",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-536",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-537",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-538",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-539",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-540",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-541",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-542",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-543",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-544",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-545",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-546",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-547",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-548",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-549",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-550",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-551",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-552",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-553",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-554",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-555",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-556",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-557",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-558",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-559",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-560",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-561",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-562",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-563",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-564",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-565",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-566",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-567",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-568",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-569",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-570",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-571",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-572",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-573",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-574",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-575",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-576",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-577",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-578",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-579",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-580",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-581",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-582",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-583",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-584",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-585",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-586",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-587",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-588",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-589",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-590",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-591",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-592",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-593",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-594",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-595",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-596",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-597",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-598",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-599",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-600",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-601",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-602",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-603",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-604",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-605",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-606",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-607",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-608",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-609",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-610",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-611",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-612",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-613",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-614",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-615",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-616",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-617",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-618",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-619",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-620",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-621",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-622",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-623",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-624",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-625",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-626",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-627",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-628",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-629",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-630",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-631",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-632",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-633",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-634",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-635",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-636",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-637",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-638",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-639",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-640",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-641",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-642",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-643",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-644",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-645",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-646",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-647",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-648",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-649",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-650",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-651",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-652",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-653",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-654",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-655",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-656",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-657",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-658",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-659",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-660",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-661",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-662",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-663",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-664",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-665",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-666",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-667",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-668",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-669",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-670",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-671",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-672",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-673",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-674",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-675",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-676",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-677",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-678",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-679",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-680",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-681",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-682",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-683",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-684",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-685",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-686",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-687",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-688",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-689",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-690",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-691",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-692",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-693",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-694",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-695",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-696",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-697",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-698",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-699",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-700",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-701",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-702",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-703",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-704",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-705",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-706",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-707",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-708",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-709",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-710",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-711",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-712",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-713",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-714",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-715",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-716",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-717",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-718",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-719",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-720",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-721",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-722",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-723",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-724",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-725",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-726",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-727",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-728",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-729",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-730",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-731",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-732",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-733",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-734",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-735",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-736",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-737",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-738",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-739",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-740",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-741",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-742",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-743",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-744",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-745",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-746",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-747",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-748",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-749",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-750",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-751",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-752",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-753",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-754",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-755",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-756",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-757",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-758",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-759",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-760",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-761",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-762",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-763",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-764",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-765",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-766",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-767",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-768",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-769",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-770",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-771",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-772",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-773",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-774",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-775",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-776",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-777",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-778",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-779",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-780",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-781",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-782",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-783",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-784",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-785",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-786",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-787",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-788",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-789",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-790",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-791",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-792",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-793",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-794",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-795",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-796",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-797",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-798",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-799",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-800",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-801",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-802",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-803",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-804",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-805",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-806",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-807",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-808",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-809",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-810",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-811",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-812",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-813",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-814",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-815",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-816",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-817",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-818",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-819",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-820",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-821",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-822",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-823",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-824",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-825",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-826",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-827",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-828",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-829",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-830",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-831",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-832",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-833",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-834",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-835",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-836",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-837",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-838",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-839",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-840",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-841",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-842",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-843",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-844",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-845",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-846",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-847",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-848",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-849",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-850",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-851",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-852",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-853",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-854",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-855",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-856",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-857",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-858",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-859",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-860",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-861",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-862",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-863",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-864",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-865",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-866",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-867",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-868",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-869",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-870",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-871",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-872",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-873",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-874",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-875",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-876",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-877",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-878",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-879",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-880",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-881",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-882",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-883",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-884",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-885",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-886",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-887",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-888",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-889",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-890",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-891",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-892",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-893",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-894",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-895",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-896",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-897",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-898",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-899",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-900",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-901",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-902",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-903",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-904",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-905",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-906",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-907",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-908",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-909",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-910",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-911",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-912",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-913",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-914",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-915",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-916",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-917",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-918",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-919",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-920",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-921",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-922",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-923",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-924",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-925",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-926",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-927",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-928",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-929",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-930",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-931",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-932",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-933",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-934",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-935",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-936",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-937",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-938",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-939",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-940",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-941",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-942",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-943",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-944",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-945",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-946",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-947",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-948",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-949",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-950",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-951",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-952",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-953",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-954",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-955",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-956",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-957",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-958",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-959",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-960",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-961",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-962",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-963",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-964",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-965",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-966",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-967",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-968",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-969",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-970",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-971",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-972",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-973",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-974",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-975",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-976",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-977",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-978",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-979",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-980",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-981",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-982",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-983",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-984",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-985",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-986",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-987",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-988",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-989",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-990",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-991",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-992",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-993",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-994",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-995",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-996",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-997",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-998",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-999",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1000",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1001",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1002",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1003",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1004",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    },
+    {
+      "id": "IMG-1005",
+      "status": "retired",
+      "reason": "NASA archive fixture removed from the photographic catalog"
+    }
+  ]
+}
