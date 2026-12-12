@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browser resource fixtures and repeatable experiments for ReDown research.">
+<title>ReDown Research Laboratory</title>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="masthead">
+    <a class="identity" href="#library"><span class="mark" aria-hidden="true">R</span><span><strong>ReDown</strong><small>Research Laboratory</small></span></a>
+    <form id="search-form" role="search" autocomplete="off">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input id="query" type="search" placeholder="Search titles, formats, or fixture IDs" aria-label="Search resources" aria-controls="suggestions" aria-autocomplete="list" spellcheck="false">
+      <button type="button" class="clear" id="clear" hidden>Clear</button>
+      <div id="suggestions" class="suggestions" hidden></div>
+    </form>
+    <nav aria-label="Site sections" class="site-nav"><a href="#library">Resources</a><a href="#experiments">Experiments</a><a href="#exports">Exports</a></nav>
+  </div>
+  <div id="browse-controls" class="browse-controls">
+    <nav id="categories" aria-label="Resource categories">
+      <button type="button" data-category="All" aria-pressed="false">All</button><button type="button" data-category="Images">Images</button><button type="button" data-category="Videos">Videos</button><button type="button" data-category="Audio">Audio</button><button type="button" data-category="Documents">Documents</button>
+    </nav>
+  </div>
+</header>
+<main id="library" class="library">
+  <div id="workspace">
+    <section id="results" aria-label="Resource results" tabindex="0">
+      <div class="result-head">
+        <div id="chips" class="chips" aria-label="Filters"></div>
+        <div class="result-meta"><p id="count" role="status">Loading inventory…</p><button class="text-button" id="open-import" type="button">Add resources</button></div>
+      </div>
+      <div id="before-grid"></div><div id="grid" aria-label="Resource cards"></div><div id="after-grid"></div>
+      <p id="empty" hidden></p><div id="sentinel"></div>
+      <button id="load" type="button" class="outline load" hidden>Load more results</button>
+    </section>
+    <aside id="preview" aria-label="Resource preview" tabindex="0" hidden>
+      <div class="preview-head"><strong id="preview-source"></strong><button class="close" type="button" id="close" aria-label="Close preview">×</button></div>
+      <div id="preview-body"></div>
+    </aside>
+  </div>
+</main>
+<main id="section" class="section" hidden></main>
+<dialog id="import-dialog" aria-labelledby="import-title">
+  <form id="import-form">
+    <div class="dialog-heading"><h2 id="import-title">Add resources</h2><button type="button" class="close" id="close-import" aria-label="Close import">×</button></div>
+    <p>Imports are saved in this browser. Export the added records to include them in the shared Site.</p>
+    <label>Resource URL<input id="single-url" type="url" placeholder="https://example.com/image.webp"></label>
+    <div class="form-pair"><label>Title<input id="single-title" type="text"></label><label>Category<select id="single-category"><option>Images</option><option>Videos</option><option>Audio</option><option>Documents</option></select></label></div>
+    <label>Thumbnail URL <span class="optional">(optional)</span><input id="single-thumb" type="url" placeholder="https://example.com/thumbnail.webp"></label>
+    <button class="outline" type="submit">Add URL</button>
+    <hr>
+    <label>Import JSON or CSV<input id="bulk-file" type="file" accept=".json,.csv,application/json,text/csv"></label>
+    <div class="actions"><button class="outline" id="bulk-import" type="button">Import file</button><button class="text-button" id="export-additions" type="button">Export additions</button></div>
+    <p id="import-status" role="status"></p>
+  </form>
+</dialog>
+<noscript><p>This laboratory requires JavaScript for search and previews. <a href="inventory.json">Download the inventory</a>.</p></noscript>
+</body>
+</html>

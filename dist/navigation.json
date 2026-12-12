@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "routing": "URL fragments on index.html",
+  "routes": [
+    {"fragment":"#library","title":"Resources","test_id":"NAV-001","deep_link_pattern":"#library/{fixture_id}"},
+    {"fragment":"#experiments","title":"Experiments"},
+    {"fragment":"#test-screenshot","title":"Screenshot targets","target_ids":["SCR-001","SCR-002","SCR-003"]},
+    {"fragment":"#test-burst","title":"Burst testing","target_ids":["BURST-001"]},
+    {"fragment":"#test-navigation","title":"Navigation testing"},
+    {"fragment":"#test-navigation/gallery","title":"Navigation gallery","test_id":"NAV-002","children":["#test-navigation/marker-01","#test-navigation/marker-02","#test-navigation/marker-03","#test-navigation/marker-04","#test-navigation/marker-05","#test-navigation/marker-06","#test-navigation/marker-07","#test-navigation/marker-08"]},
+    {"fragment":"#test-manifest","title":"Manifest testing"},
+    {"fragment":"#test-failure","title":"Failure testing"},
+    {"fragment":"#exports","title":"Exports"}
+  ]
+}
