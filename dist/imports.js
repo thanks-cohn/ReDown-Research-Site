@@ -1,4 +1,4 @@
-import { categories } from './search.js';
+import { categories } from './search.js?v=photo-v2';
 
 const $ = id => document.getElementById(id);
 const mimeTypes = {

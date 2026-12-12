@@ -1,8 +1,8 @@
-import { byId, categories, prepare, search } from './search.js';
-import { experimentPage } from './experiments.js';
-import { initImporter } from './imports.js';
-import { loading } from './loading.js';
-import { addPhotoOutline, adjacentPhotograph, canUsePhotoArrow, initMachineVision } from './machine-vision.mjs';
+import { byId, categories, prepare, search } from './search.js?v=photo-v2';
+import { experimentPage } from './experiments.js?v=photo-v2';
+import { initImporter } from './imports.js?v=photo-v2';
+import { loading } from './loading.js?v=photo-v2';
+import { addPhotoOutline, adjacentPhotograph, canUsePhotoArrow, initMachineVision } from './machine-vision.mjs?v=photo-v2';
 
 const $ = id => document.getElementById(id);
 const results = $('results');
@@ -38,7 +38,7 @@ let extendOnScroll = false;
 const detailCache = new Map();
 const nodeCache = new Map();
 const missingThumbs = new Set();
-const worker = window.Worker ? new Worker('search-worker.js',{type:'module'}) : null;
+const worker = window.Worker ? new Worker('search-worker.js?v=photo-v2',{type:'module'}) : null;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -600,7 +600,7 @@ function refreshIndex(rows) {
 showChips();
 route();
 try {
-  const response = await data('catalog.json',AbortSignal.timeout(15000));
+  const response = await data('catalog.json?v=photo-v2',AbortSignal.timeout(15000));
   const {resources} = await response.json();
   const importer = await initImporter(resources,refreshIndex);
   refreshIndex([...resources,...importer.additions]);

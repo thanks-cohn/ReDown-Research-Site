@@ -3,13 +3,13 @@
   "artifacts": [
     {
       "path": "app.js",
-      "size_bytes": 23859,
-      "sha256": "79b04fb3c7779b42f6ebe87367eda65359d72b8ac80c111ac3d006bdd9e6d885"
+      "size_bytes": 23936,
+      "sha256": "c35541d1cc5f82d8d0bc65121e888e60a3170b07238f900f0a6fdd5b125c15e4"
     },
     {
       "path": "index.html",
-      "size_bytes": 4430,
-      "sha256": "14dcef4824b1777e77b22fd6a4767c7e5edc58fba47aacd37c985504289e2aa9"
+      "size_bytes": 4463,
+      "sha256": "611a4238163e9c2ea88d543f4364f2acab3e705c72284327d58239e8e3d97919"
     },
     {
       "path": "experiments.js",
@@ -30,6 +30,16 @@
       "path": "MACHINE-VISION.md",
       "size_bytes": 3447,
       "sha256": "589aaa564b3d2d37be5891a7ac219d21df86b219ee5d0e0101a18c3d80a13fdf"
+    },
+    {
+      "path": "search-worker.js",
+      "size_bytes": 360,
+      "sha256": "79f892851e7f50e0a0270680b8487e998d943e2876a1614ff5bcef7bedaafaf6"
+    },
+    {
+      "path": "imports.js",
+      "size_bytes": 8904,
+      "sha256": "b271502341348061495340695f1206fc632273b49cb0710f320ce4cbe45e80fa"
     }
   ]
 }

@@ -1,4 +1,4 @@
-import { byId, prepare, search } from './search.js';
+import { byId, prepare, search } from './search.js?v=photo-v2';
 let items = [];
 self.onmessage = ({ data }) => {
   if (data.items) items = data.items.sort(byId).map(prepare);
