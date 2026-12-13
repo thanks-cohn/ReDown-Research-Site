@@ -1,4 +1,4 @@
-# ReDown Research Laboratory operating guide
+# Bungle Research Lab operating guide
 
 Photographic inventory version 2.0.0.
 

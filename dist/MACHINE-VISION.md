@@ -20,8 +20,8 @@ Green follows the actual thumbnail rectangle. A cropped thumbnail fills its tile
 
 Use Left and Right in an expanded photograph to traverse the current ordered photographic search results. At either end the next key wraps to the opposite end. Navigation uses the full result list regardless of how many thumbnails are loaded or mounted. If a related photograph is outside that list, Right enters at the first result and Left enters at the last. An empty result list has no destination, and a one-photo list already showing that photograph does not reopen it. The arrows are ignored in editable controls and when combined with modifier keys.
 
-- Catalog: `ReDown Lab | CATALOG`
-- Expanded: `ReDown Lab | EXPANDED | <fixture-id> | <position>/<photo-total> | <state>`
+- Catalog: `Bungle Research Lab | CATALOG`
+- Expanded: `Bungle Research Lab | EXPANDED | <fixture-id> | <position>/<photo-total> | <state>`
 - When enabled, the title ends with ` | MACHINE VISION`.
 - Position is one-based, and is zero when the expanded photograph is outside the current results.
 - `LOADING` starts with selection, `READY` follows a successful load of the currently selected original, and `UNAVAILABLE` means its load failed or the fixture is marked missing. Older image and metadata operations cannot set the new selection's title state.

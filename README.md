@@ -1,4 +1,4 @@
-# ReDown Research Laboratory
+# Bungle Research Lab
 
 [Open the deployed lab](https://thanks-cohn.github.io/ReDown-Research-Site/)
 

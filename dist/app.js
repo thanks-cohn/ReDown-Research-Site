@@ -325,8 +325,8 @@ function metadata(row) {
 function updateWindowTitle() {
   const state = preview.dataset.photoState;
   const position = state ? photoHits.findIndex(row => row.id === currentId) + 1 : 0;
-  let title = state ? 'ReDown Lab | EXPANDED | '+currentId+' | '+position+'/'+photoHits.length+' | '+state
-    : 'ReDown Lab | CATALOG';
+  let title = state ? 'Bungle Research Lab | EXPANDED | '+currentId+' | '+position+'/'+photoHits.length+' | '+state
+    : 'Bungle Research Lab | CATALOG';
   if (document.documentElement.classList.contains('machine-vision')) title += ' | MACHINE VISION';
   document.title = title;
 }
