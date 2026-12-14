@@ -431,7 +431,7 @@ async function openPreview(row, origin) {
   info.append(direct);
   if (row.source_url) info.append(resourceLink({url:row.source_url},'Source and attribution'));
   if (row.license_url) info.append(resourceLink({url:row.license_url},'License'));
-  if (row.mapped_url && row.mapped_url !== row.url) info.append(resourceLink({url:row.mapped_url},'Original dataset JPEG'));
+  if (row.hosted_original_url && row.hosted_original_url !== row.url) info.append(resourceLink({url:row.hosted_original_url},'Original dataset JPEG'));
   if (row.availability !== 'missing' && !/^https?:/.test(row.url)) {
     const download = element('a','text-button','Download');
     download.href = row.url;

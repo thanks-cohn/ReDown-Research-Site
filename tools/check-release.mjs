@@ -19,10 +19,16 @@ assert.equal(new Set(photos.map(row=>row.source_mirror_sha256)).size,photos.leng
 for(const row of photos) {
   const pinned = byId.get(row.id);
   assert(pinned);
-  for(const key of ['title','url','thumbnail','sha256','license','verified_reference_caption','source_image_id']) assert.equal(row[key],pinned[key],row.id+' '+key);
+  for(const key of ['title','thumbnail','sha256','license','verified_reference_caption','source_image_id']) assert.equal(row[key],pinned[key],row.id+' '+key);
   assert.match(row.mapped_url,/^https:\/\/open-images-dataset\.s3\.amazonaws\.com\/validation\/[a-f0-9]{16}\.jpg$/);
   assert.equal(hash(await readFile(at(row.thumbnail))),row.thumbnail_sha256,row.id+' thumbnail');
-  if(row.url!==row.mapped_url) assert.equal(hash(await readFile(at(row.url))),row.sha256,row.id+' variant');
+  const original=`photo-originals/${row.source_image_id}.jpg`;
+  assert.equal(row.hosted_original_url,original);
+  assert.equal(row.url,row.format==='jpeg'?original:pinned.url);
+  const bytes=await readFile(at(original));
+  assert.equal(bytes.length,row.source_mirror_size_bytes);
+  assert.equal(hash(bytes),row.source_mirror_sha256,row.id+' original');
+  assert.equal(hash(await readFile(at(row.url))),row.sha256,row.id+' display');
 }
 for(const folder of ['fixtures','thumbs']) {
   assert((await readdir(at(folder))).every(name=>!/^(img|nasa)-/i.test(name)),folder+' contains retired photo bytes');

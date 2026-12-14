@@ -22,3 +22,9 @@ python -m http.server 8000 --directory dist
 ```
 
 The optional `--source-cache` argument accepts a directory of pinned JPEGs by dataset ID for an offline build. The same integrity checks apply to cache and upstream bytes.
+
+## Cloudflare same-origin research build (2.0.1)
+
+This isolated branch uses only the previously vetted, licensed canonical photo inventory. Original JPEGs are copied byte-for-byte during the build, verified against the pinned SHA-256 and size, and served from `photo-originals/` on the research origin. Dataset URLs and credits remain provenance. PNG/WebP variants retain their pinned bytes. No private R2 collection is included. The old GitHub Pages release is unchanged; do not switch Python site pins until the new live release has been verified.
+
+Build command: `bash tools/build-cloudflare.sh`. Output: `dist`.

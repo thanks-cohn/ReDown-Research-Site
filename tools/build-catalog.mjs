@@ -3,13 +3,16 @@ import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
 import { byId } from '../dist/search.js';
 
-const version = '2.0.0';
+const version = '2.0.1';
 const root = new URL('../dist/',import.meta.url);
 const file = name => new URL(name,root);
 const localJson = async name => JSON.parse(await readFile(file(name),'utf8'));
 const write = (name,payload,space=0) => writeFile(file(name),JSON.stringify(payload,null,space)+'\n');
 const data = name => new URL('../data/'+name,import.meta.url);
-const photos = JSON.parse(gunzipSync(await readFile(data('canonical-photos.json.gz'))));
+const photos = JSON.parse(gunzipSync(await readFile(data('canonical-photos.json.gz')))).map(row => {
+  const hosted_original_url = `photo-originals/${row.source_image_id}.jpg`;
+  return {...row, hosted_original_url, url:row.format==='jpeg'?hosted_original_url:row.url};
+});
 const audit = JSON.parse(await readFile(data('photo-audit.json'),'utf8'));
 const retired = JSON.parse(await readFile(data('retired-fixtures.json'),'utf8')).resources;
 const retained = (await localJson('technical-fixtures.json')).resources;
@@ -40,7 +43,7 @@ await mkdir(details);
 const cardFields = [
   'id','title','description','category','format','mime','subject','source',
   'url','thumbnail','width','height','tags','scenarios','availability','filename',
-  'source_url','original_source_url','license_url','mapped_url','verified_reference_caption','original_source_title',
+  'source_url','original_source_url','license_url','mapped_url','hosted_original_url','verified_reference_caption','original_source_title',
   'expected_visible_objects','verified_counts','colors','scene_characteristics',
   'spatial_relationships','semantic_verification_status'
 ];
@@ -53,11 +56,11 @@ for (let offset=0;offset<rows.length;offset+=24) {
 }
 await write('catalog.json',{version,resources:cards});
 const checksumFields = ['id','filename','url','mime','width','height','size_bytes','sha256','availability',
-  'mapped_url','source_original_width','source_original_height','source_mirror_sha256','source_mirror_size_bytes',
+  'mapped_url','hosted_original_url','source_original_width','source_original_height','source_mirror_sha256','source_mirror_size_bytes',
   'thumbnail','thumbnail_sha256','thumbnail_size_bytes','perceptual_hash','difference_hash'];
 await write('checksums.json',{version,algorithm:'SHA-256',resources:rows.map(row =>
   Object.fromEntries(checksumFields.filter(key=>Object.hasOwn(row,key)).map(key=>[key,row[key]])))});
-const semanticFields = ['id','title','source_image_id','url','mapped_url','original_source_url','original_source_title','source_url',
+const semanticFields = ['id','title','source_image_id','url','mapped_url','hosted_original_url','original_source_url','original_source_title','source_url',
   'thumbnail','sha256','size_bytes','width','height','format','mime','verified_reference_caption','source_captions',
   'expected_visible_objects','object_annotations','verified_counts','count_evidence','colors','scene_characteristics','spatial_relationships','activities',
   'perceptual_hash','difference_hash','visual_complexity','semantic_verification_status','split','source','attribution',
@@ -145,7 +148,7 @@ await writeFile(file('VERIFICATION.md'),[
   table('Acquisition rejection','Candidates',stats),
   'The pre-screen excluded non-CC-BY-2.0 images, missing credits, uncertain rotations, caption/label disagreements and likely depictions. Review codes above count later acquisition-stage rejections. Exact SHA-256 and whole-frame perceptual hashes were compared globally before splitting. The perceptual policy rejects pHash distance ≤5 or pHash distance ≤10 and dHash distance ≤8. This reduces leakage but cannot guarantee detection of severe crops or unrelated photographs from the same shoot.',
   '## Search and remaining limitations',
-  'See search-tests.json and search-contract.json for verified query sequences and LIMITATIONS.md for model, external hosting and rights boundaries. Images served from the dataset mirror can become unavailable after the audit. Re-run byte and visual checks immediately before a campaign.',
+  'See search-tests.json and search-contract.json for verified query sequences and LIMITATIONS.md for model, external hosting and rights boundaries. The build verifies and hosts source JPEG bytes on the same origin; upstream provenance remains recorded. Re-run byte and visual checks immediately before a campaign.',
   'Dataset credits: [Open Images](https://storage.googleapis.com/openimages/web/index.html), [Localized Narratives](https://google.github.io/localized-narratives/). Photo-specific attribution and license URLs appear in the inventory.'
 ].join('\n\n')+'\n');
 await rm(file('technical-fixtures.json'));

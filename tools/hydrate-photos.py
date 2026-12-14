@@ -75,10 +75,12 @@ def hydrate(row, local):
     variant = None if row['format'] == 'jpeg' else DIST / row['url']
     thumb_valid = target.is_file() and checked(target.read_bytes(),row['thumbnail_size_bytes'],row['thumbnail_sha256'])
     variant_valid = variant is None or variant.is_file() and checked(variant.read_bytes(),row['size_bytes'],row['sha256'])
-    if thumb_valid and variant_valid:
+    original_target = DIST / 'photo-originals' / (row['source_image_id'] + '.jpg')
+    original_valid = original_target.is_file() and checked(original_target.read_bytes(),row['source_mirror_size_bytes'],row['source_mirror_sha256'])
+    if thumb_valid and variant_valid and original_valid:
         return False
     try:
-        blob = get_original(row,local)
+        blob = original_target.read_bytes() if original_valid else get_original(row,local)
         if not checked(blob,row['source_mirror_size_bytes'],row['source_mirror_sha256']):
             raise ValueError('Upstream image bytes no longer agree with the verified dataset')
         with Image.open(BytesIO(blob)) as original:
@@ -87,6 +89,9 @@ def hydrate(row, local):
             photo = ImageOps.exif_transpose(original).convert('RGB')
         if photo.size != (row['source_original_width'],row['source_original_height']):
             raise ValueError('Source dimensions disagree with the verified dataset')
+        if not original_valid:
+            original_target.parent.mkdir(parents=True, exist_ok=True)
+            original_target.write_bytes(blob)
         if not thumb_valid:
             thumbnail = photo.copy()
             thumbnail.thumbnail((340,270),Image.Resampling.LANCZOS)
@@ -110,7 +115,8 @@ if __name__ == '__main__':
     expected.update(DIST / row['url'] for row in rows if row['format'] != 'jpeg')
     with ThreadPoolExecutor(max_workers=16) as executor:
         count = sum(executor.map(lambda row:hydrate(row,args.source_cache),rows))
-    for directory in ('photo-thumbs','photo-variants'):
+    expected.update(DIST / 'photo-originals' / (row['source_image_id'] + '.jpg') for row in rows)
+    for directory in ('photo-thumbs','photo-variants','photo-originals'):
         for asset in (DIST/directory).glob('*'):
             if asset not in expected:
                 raise ValueError(f'Unexpected photographic artifact: {asset}')
