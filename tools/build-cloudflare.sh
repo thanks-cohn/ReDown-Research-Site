@@ -1,16 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
-if ! command -v ffmpeg >/dev/null || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf ]; then
-  if command -v sudo >/dev/null; then
-    sudo apt-get update
-    sudo apt-get install -y ffmpeg fonts-dejavu-core
-  else
-    echo 'Missing ffmpeg/DejaVu prerequisites; refusing incomplete release' >&2
-    exit 1
-  fi
-fi
-python -m pip install Pillow==13.0.0 reportlab==4.4.9
-python tools/generate.py
+# Cloudflare Pages builds are unprivileged. Use packaged encoder and font.
+python -m pip install Pillow==13.0.0 reportlab==4.4.9 imageio-ffmpeg==0.6.0 matplotlib==3.10.8
+REDOWN_PORTABLE_VIDEO=1 python tools/generate.py
 python tools/hydrate-photos.py
 node tools/build-catalog.mjs
 node tools/verify-search-contract.mjs

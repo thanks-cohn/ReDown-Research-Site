@@ -2,11 +2,16 @@
 import hashlib
 import json
 import math
+import os
 import subprocess
 import wave
 import zipfile
 from pathlib import Path
 from reportlab.pdfgen import canvas
+
+PORTABLE_VIDEO = os.environ.get('REDOWN_PORTABLE_VIDEO') == '1'
+if PORTABLE_VIDEO:
+    from portable_video import encode_video
 
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
 VERSION = '2.0.0'
@@ -42,10 +47,13 @@ for i in range(12):
     bar = f'color=c=0x5ed0ba:s={width//3*2}x44:r=12:d={3+i%3}'
     graph = f'[0:v]{filters}[base];[base][1:v]overlay=x=18:y=70+mod(t*95\\,{height-135})'
     out = ROOT / f'fixtures/{id.lower()}.mp4'
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','lavfi','-i',source,'-f','lavfi','-i',bar,
-                    '-filter_complex',graph,'-c:v','libx264','-pix_fmt','yuv420p','-threads','1','-movflags','+faststart',str(out)],check=True)
     thumb = f'thumbs/{id.lower()}.webp'
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(out),'-frames:v','1','-vf','scale=360:-2','-threads','1',str(ROOT / thumb)],check=True)
+    if PORTABLE_VIDEO:
+        encode_video(out, ROOT / thumb, id, width, height, background, 3+i%3)
+    else:
+        subprocess.run(['ffmpeg','-loglevel','error','-y','-f','lavfi','-i',source,'-f','lavfi','-i',bar,
+                        '-filter_complex',graph,'-c:v','libx264','-pix_fmt','yuv420p','-threads','1','-movflags','+faststart',str(out)],check=True)
+        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(out),'-frames:v','1','-vf','scale=360:-2','-threads','1',str(ROOT / thumb)],check=True)
     record(id,title,'Videos','mp4','Motion',f'{width} × {height} H.264 motion target, {3+i%3} seconds, with numbered frames.',thumbnail=thumb,width=width,height=height,tags=['motion','silent','portrait' if height>width else 'square' if height==width else 'landscape'],scenarios=['video-playback','direct-file'])
 
 for i in range(12):

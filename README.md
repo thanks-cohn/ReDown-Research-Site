@@ -28,3 +28,5 @@ The optional `--source-cache` argument accepts a directory of pinned JPEGs by da
 This isolated branch uses only the previously vetted, licensed canonical photo inventory. Original JPEGs are copied byte-for-byte during the build, verified against the pinned SHA-256 and size, and served from `photo-originals/` on the research origin. Dataset URLs and credits remain provenance. PNG/WebP variants retain their pinned bytes. No private R2 collection is included. The old GitHub Pages release is unchanged; do not switch Python site pins until the new live release has been verified.
 
 Build command: `bash tools/build-cloudflare.sh`. Output: `dist`.
+
+Cloudflare uses an unprivileged portable FFmpeg encoder and Pillow-rendered frame labels. Technical video/thumbnail bytes may differ from the prior system-FFmpeg build; new checksums describe the actual artifacts. Canonical photo bytes and hashes must still match exactly. The ordinary local generator remains unchanged unless REDOWN_PORTABLE_VIDEO=1.
