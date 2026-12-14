@@ -531,6 +531,12 @@ query.addEventListener('input',() => {
   switchToLibrary();
   scheduleSearch();
 });
+// Stable non-editable focus anchor for manual and accessible research input.
+// Do not change query, filters, route, preview, scroll, or fixture selection.
+$('focus-page').addEventListener('click',() => {
+  hideSuggestions();
+  $('focus-page').focus({preventScroll:true});
+});
 query.addEventListener('focus',showSuggestions);
 query.addEventListener('keydown',event => {
   if (event.key === 'ArrowDown' && !suggestions.hidden) {

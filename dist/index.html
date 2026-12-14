@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Browser resource fixtures and repeatable experiments for Bungle Research Lab.">
 <title>Bungle Research Lab | CATALOG</title>
-<link rel="stylesheet" href="styles.css?v=photo-v2">
+<link rel="stylesheet" href="styles.css?v=photo-v2-focus-1">
 <link rel="stylesheet" href="machine-vision.css?v=photo-v2">
-<script type="module" src="app.js?v=photo-v2-bungle"></script>
+<script type="module" src="app.js?v=photo-v2-focus-1"></script>
 </head>
 <body>
 <header class="header">
@@ -19,7 +19,7 @@
       <button type="button" class="clear" id="clear" hidden>Clear</button>
       <div id="suggestions" class="suggestions" hidden></div>
     </form>
-    <nav aria-label="Site sections" class="site-nav"><a href="#library">Resources</a><a href="#experiments">Experiments</a><a href="#exports">Exports</a></nav>
+    <nav aria-label="Site sections" class="site-nav"><a href="#library">Resources</a><a href="#experiments">Experiments</a><a href="#exports">Exports</a><button id="focus-page" class="outline" type="button" title="Move keyboard focus out of the search field without changing results">Focus Page</button></nav>
   </div>
   <div id="browse-controls" class="browse-controls">
     <nav id="categories" aria-label="Resource categories">
